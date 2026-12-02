@@ -11,10 +11,13 @@
 ## Discussion categories
 
 - **Announcements:** release notes and reading schedules.
-- **General:** cross-chapter questions.
+- **General:** cross-chapter questions and reading-group coordination.
 - **Q&A:** bounded interpretation questions.
 - **Ideas:** proposals for future research notes or reader functions.
-- **Reading groups:** chapter-specific programs.
+- **Polls** and **Show and tell:** bounded community research and reader work.
+
+Use the `volume-i` through `volume-vi` labels for chapter routing. Book-level or
+cross-volume material may use more than one volume label.
 
 ## Triage rule
 

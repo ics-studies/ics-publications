@@ -26,7 +26,9 @@ yet contain the two English book manuscripts or the unpublished second edition.
 
 ## Discussion and issue areas
 
-- **Discussions:** conceptual questions, chapter interpretation, reading groups and research proposals.
+- **Discussions:** Announcements, General, Ideas, Polls, Q&A and Show and tell.
+- **Volume routing:** apply one `volume-i` to `volume-vi` label to each discussion
+  or issue so cross-volume work remains searchable.
 - **Issues:** source errors, citation corrections, rendering defects, accessibility defects and proposal updates.
 - **Not accepted:** personal data, confidential calibration samples, copyright-infringing text, harassment and off-topic promotion.
 
