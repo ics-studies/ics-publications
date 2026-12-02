@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reading and conceptual discussion
+    url: https://github.com/ics-studies/ics-publications/discussions
+    about: Ask interpretive questions in Discussions. Use Issues for actionable defects.
+  - name: Rights or private security concern
+    url: mailto:members@ics-studies.org
+    about: Report private rights, security or confidentiality concerns by email.
