@@ -3,6 +3,16 @@ description: Report navigation, rendering or accessibility problems.
 title: "[Reader] "
 labels: ["reader"]
 body:
+  - type: dropdown
+    id: work
+    attributes:
+      label: Reader area
+      options:
+        - The Normative Foundations of Interstellar Civilization
+        - On Recursive Freedom: A Theory of the Freedom to Revise
+        - ICS Publications Reader home
+    validations:
+      required: true
   - type: input
     id: url
     attributes:

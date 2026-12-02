@@ -3,10 +3,27 @@ description: Report a factual, citation, typographical or translation correction
 title: "[Errata] "
 labels: ["errata"]
 body:
-  - type: input
+  - type: dropdown
     id: work
     attributes:
-      label: Work and version
+      label: Work
+      options:
+        - The Normative Foundations of Interstellar Civilization
+        - On Recursive Freedom: A Theory of the Freedom to Revise
+    validations:
+      required: true
+  - type: dropdown
+    id: volume
+    attributes:
+      label: Volume
+      options:
+        - Normative Foundations · Volume I
+        - Normative Foundations · Volume II
+        - Normative Foundations · Volume III
+        - Normative Foundations · Volume IV
+        - Recursive Freedom · Volume I
+        - Recursive Freedom · Volume II
+        - Cross-volume or reader-wide
     validations:
       required: true
   - type: input

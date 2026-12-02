@@ -3,6 +3,29 @@ description: Submit a bounded objection to a definition, argument or inference.
 title: "[Conceptual] "
 labels: ["conceptual"]
 body:
+  - type: dropdown
+    id: work
+    attributes:
+      label: Work
+      options:
+        - The Normative Foundations of Interstellar Civilization
+        - On Recursive Freedom: A Theory of the Freedom to Revise
+    validations:
+      required: true
+  - type: dropdown
+    id: volume
+    attributes:
+      label: Volume
+      options:
+        - Normative Foundations · Volume I
+        - Normative Foundations · Volume II
+        - Normative Foundations · Volume III
+        - Normative Foundations · Volume IV
+        - Recursive Freedom · Volume I
+        - Recursive Freedom · Volume II
+        - Cross-volume
+    validations:
+      required: true
   - type: input
     id: locator
     attributes:

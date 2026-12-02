@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Appendix D. Compendium of Protocol-Stack Rules | Normative Foundations</title>
+  <meta name="description" content="Appendix D. Compendium of Protocol-Stack Rules, from Volume IV of The Normative Foundations of Interstellar Civilization by Xue Zhixin.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Appendix D. Compendium of Protocol-Stack Rules">
+  <meta property="og:description" content="Appendix D. Compendium of Protocol-Stack Rules, from Volume IV of The Normative Foundations of Interstellar Civilization by Xue Zhixin.">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://ics-studies.org/en/first-edition.html">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/reader.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article-body'), {delimiters: [{left: '$$', right: '$$', display: true}, {left: '\\(', right: '\\)', display: false}, {left: '\\[', right: '\\]', display: true}], throwOnError: false});"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Appendix D. Compendium of Protocol-Stack Rules", "isPartOf": {"@type": "Book", "name": "The Normative Foundations of Interstellar Civilization", "author": {"@type": "Person", "name": "Xue Zhixin"}, "bookEdition": "Preliminary English Edition · Four Volumes · 2026", "identifier": "https://doi.org/10.5281/zenodo.21979098"}, "inLanguage": "en", "url": "https://ics-studies.github.io/ics-publications/reader/normative-foundations-en/volume-iv/appendix-d.html"}</script>
+</head>
+<body data-reader-page>
+  <a class="skip-link" href="#main">Skip to the chapter</a>
+  <div class="reader-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../../index.html"><span class="brand-mark">ICS</span>Publications Reader</a>
+      <div class="topbar-tools">
+        <a class="tool-link desktop-only" href="../index.html">Book contents</a>
+        <a class="tool-link desktop-only" href="index.html">Volume contents</a>
+        <button class="tool-button type-tool" id="font-decrease" type="button" aria-label="Decrease text size">A−</button>
+        <button class="tool-button type-tool" id="font-increase" type="button" aria-label="Increase text size">A+</button>
+        <button class="tool-button desktop-only" id="width-toggle" type="button" aria-label="Toggle wide reading measure" aria-pressed="false">Wide</button>
+        <button class="tool-button toc-toggle" id="toc-toggle" type="button" aria-controls="toc-panel" aria-expanded="false">Contents</button>
+      </div>
+    </div>
+  </header>
+  <button class="toc-backdrop" type="button" aria-label="Close contents"></button>
+  <div class="reader-layout">
+    <aside class="reader-sidebar" id="toc-panel">
+      <div class="sidebar-head">
+        <a href="../index.html">Normative Foundations</a>
+        <h2>Volume IV · Appendices and Resources</h2>
+      </div>
+      <div class="toc-scroll"><nav class="toc-list" aria-label="Volume contents"><div class="toc-group"><span class="toc-group-title">Technical Appendices</span><ol><li><a href="appendix-a.html">Appendix A. Core Glossary</a></li><li><a href="appendix-b.html">Appendix B. Index of Argument Nodes</a></li><li><a href="appendix-c.html">Appendix C. Indicator Computation Guide</a></li><li><a href="appendix-d.html" aria-current="page">Appendix D. Compendium of Protocol-Stack Rules</a></li><li><a href="appendix-e.html">Appendix E. Simulation Model Technical Documentation</a></li><li><a href="appendix-f.html">Appendix F. Compendium of Formal Proofs</a></li></ol></div><div class="toc-group"><span class="toc-group-title">Concordance Appendices</span><ol><li><a href="appendix-g.html">Appendix G. Concordance with International Space Law</a></li><li><a href="appendix-h.html">Appendix H. Concordance with the AI-Ethics Literature</a></li><li><a href="appendix-i.html">Appendix I. Concordance with the Longtermism Literature</a></li><li><a href="appendix-j.html">Appendix J. Minimal Argument Paths</a></li></ol></div><div class="toc-group"><span class="toc-group-title">Resource Appendices</span><ol><li><a href="appendix-k.html">Appendix K. Teaching Resource Pack</a></li><li><a href="appendix-l.html">Appendix L. Research Agenda and Open Questions</a></li><li><a href="appendix-m.html">Appendix M. Extended Reading Guide</a></li></ol></div></nav></div>
+    </aside>
+    <main class="reader-main" id="main">
+      <div class="article-shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../index.html">ICS Reader</a><span>/</span>
+          <a href="../index.html">Normative Foundations</a><span>/</span>
+          <a href="index.html">Volume IV</a>
+        </nav>
+        <article>
+          <header class="article-header">
+            <h1>Appendix D. Compendium of Protocol-Stack Rules</h1>
+            <p class="article-meta"><span>Technical Appendices</span><span>Appendices and Resources</span><span>23 min read</span></p>
+          </header>
+          <div class="article-body"><h3 id="i-the-task-and-positioning-of-this-appendix">I. The Task and Positioning of This Appendix</h3><p>This appendix provides a complete compilation of rules for the protocol stack of the book <em>Normative Foundations of Interstellar Civilization</em>. The protocol stack is the core methodological innovation of this treatise: drawing on the modular design idea of computer-network protocol stacks, it organizes the interstellar-civilization governance framework into five layers. The task of this appendix is to convert the protocol-stack architecture proposed in Part Four (Institutional Design) into an operable rule system.</p><h3 id="ii-the-relationship-between-the-protocol-stack-and-the-new-three-views">II. The Relationship Between the Protocol Stack and the New Three Views</h3><p>The design of the protocol stack directly carries the normative implications of the New Three Views:</p><pre class="diagram">+-------------------------------------------------------------------+
+| The Relationship Between the Protocol Stack and the New Three |
+| Views |
++-------------------------------------------------------------------+
+| |
+| L₀ Layer (Physical Constraints Layer) |
+| +- Carries the inviolability of physical laws |
+| |
+| L₁ Layer (Ontological-Epistemological Framework Layer) |
+| +- New Cosmology (NC): relationality, process, participation |
+| +- New View of Life (NL): substrate-crossing, negentropy, |
+| | continuum |
+| +- New View of Cognition (NK): participatory, social, deep |
+| uncertainty |
+| |
+| L₂ Layer (Normative Principles Layer) |
+| +- Recursive Freedom Principle (RFP): derived from NC |
+| +- Negentropic Responsibility Principle (NRP): derived from NL |
+| +- Reversibility Principle (REV): derived from NK |
+| |
+| L₃ Layer (Institutional Design Layer) |
+| +- Multi-Intelligence Tribunal, Universe-level IRB, |
+| Intergenerational Trust, etc. |
+| |
+| L₄ Layer (Operational Protocols Layer) |
+| +- Indicators such as UCS, RFD, CRV, CDI, MBCL, CSIA |
+| |
++-------------------------------------------------------------------+</pre><h3 id="iii-maturity-statement">III. Maturity Statement</h3><p>According to the statement in Chapter Zero §0.5, the protocol-stack rules of this appendix are at the institutional-prototype stage (TRL 2-3):</p><p>Table D.0.1 Protocol Stack Maturity Statement</p><div class="table-wrap"><table><thead><tr><th><p><strong>Layer</strong></p></th><th><p><strong>Maturity Level</strong></p></th><th><p><strong>Scope of Application</strong></p></th><th><p><strong>Usage Restriction</strong></p></th></tr></thead><tbody><tr><td><p>L₀</p></td><td><p>Based on scientific consensus</p></td><td><p>Universally applicable</p></td><td><p>Scientific consensus prevails</p></td></tr><tr><td><p>L₁</p></td><td><p>Theoretical framework</p></td><td><p>Academic research</p></td><td><p>Requires continuous argumentation</p></td></tr><tr><td><p>L₂</p></td><td><p>Normative proposal</p></td><td><p>Academic discussion</p></td><td><p>Requires ethical argumentation</p></td></tr><tr><td><p>L₃</p></td><td><p>Institutional prototype</p></td><td><p>Policy sandboxing</p></td><td><p>Not applicable to actual governance</p></td></tr><tr><td><p>L₄</p></td><td><p>Conceptual prototype</p></td><td><p>Academic research</p></td><td><p>Not applicable to mandatory adjudication</p></td></tr></tbody></table></div><h3 id="iv-instructions-for-use">IV. Instructions for Use</h3><p>Ways to use this appendix:</p><ol><li>Theoretical researchers: understand the complete rule system of the protocol stack</li><li>Institutional designers: refer to the rule templates for institutional design</li><li>Policy analysts: use the rules for policy assessment</li><li>Critics: identify potential weaknesses in the rule system</li></ol><p>D.1 General Provisions of the Protocol Stack</p><p>D.1.1 Purpose of the Protocol Stack</p><p>D.1.1.1 Definition of the Protocol Stack</p><div class="formal-block">Definition D.1.1 (Protocol Stack)</div><p><em>ProtocolStack</em><em> </em><em>≜</em><em> </em><em>⟨</em><em>L</em><sub><em>0</em></sub><em>,</em><em> </em><em>L</em><sub><em>1</em></sub><em>,</em><em> </em><em>L</em><sub><em>2</em></sub><em>,</em><em> </em><em>L</em><sub><em>3</em></sub><em>,</em><em> </em><em>L</em><sub><em>4</em></sub><em>,</em><em> </em><em>OneLoop</em><em> </em><em>⟩</em></p><p>Where:</p><ul><li><em>L</em><sub><em>0</em></sub>: Physical Constraints Layer</li><li><em>L</em><sub><em>1</em></sub>: Ontological-Epistemological Framework Layer</li><li><em>L</em><sub><em>2</em></sub>: Normative Principles Layer</li><li><em>L</em><sub><em>3</em></sub>: Institutional Design Layer</li><li><em>L</em><sub><em>4</em></sub>: Operational Protocols Layer</li><li><em>OneLoop</em>: Versioned Rollback Loop</li></ul><p>D.1.1.2 Purpose of the Protocol Stack</p><p>Rule D.1.1 (Purpose Statement)</p><p>The purpose of the protocol stack is to provide a modular, traceable, and revisable normative framework for interstellar-civilization governance.</p><p>Formal Statement</p><p><em>Purpose</em><em>(</em><em>ProtocolStack</em><em>)</em><em> </em><em>=</em><em> </em><em>Modularity</em><em> </em><em>∧</em><em>Traceability</em><em> </em><em>∧</em><em>Revisability</em></p><p>Decomposition of the Purpose</p><div class="table-wrap"><table><thead><tr><th><p><strong>Purpose</strong></p></th><th><p><strong>Definition</strong></p></th><th><p><strong>Means of Realization</strong></p></th></tr></thead><tbody><tr><td><p>Modularity</p></td><td><p>Each layer can be designed and revised independently</p></td><td><p>Layer separation, clear interfaces</p></td></tr><tr><td><p>Traceability</p></td><td><p>Each rule can be traced back to upper-level constraints</p></td><td><p>Load-bearing relations, dependency annotation</p></td></tr><tr><td><p>Revisability</p></td><td><p>Rules can be revised based on feedback</p></td><td><p>Versioned management, rollback mechanism</p></td></tr></tbody></table></div><p>D.1.1.3 Scope of Application of the Protocol Stack</p><p>Rule D.1.2 (Scope of Application)</p><p>The protocol stack applies to the following situations:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Applicable Situation</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Academic research</p></td><td><p>Theoretical exploration, conceptual analysis</p></td></tr><tr><td><p>Policy sandboxing</p></td><td><p>Policy simulation, scenario deduction</p></td></tr><tr><td><p>Institutional design</p></td><td><p>Institutional prototypes, rule drafts</p></td></tr><tr><td><p>Stress testing</p></td><td><p>Theory testing, weakness identification</p></td></tr></tbody></table></div><p>Non-Applicable Situations</p><div class="table-wrap"><table><thead><tr><th><p><strong>Non-Applicable Situation</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Mandatory governance</p></td><td><p>Not applicable to actual mandatory decisions</p></td></tr><tr><td><p>Legal adjudication</p></td><td><p>Does not replace the existing legal system</p></td></tr><tr><td><p>Precise scoring</p></td><td><p>Not used for precise scoring of individuals</p></td></tr></tbody></table></div><p>D.1.2 Structure of the Protocol Stack</p><p>D.1.2.1 The Five-Layer Structure</p><p>Rule D.1.3 (Five-Layer Structure)</p><p>The protocol stack consists of five layers, each with a different function and stability.</p><p>Table D.1.1 The Five-Layer Structure of the Protocol Stack</p><div class="table-wrap"><table><thead><tr><th><p><strong>Layer</strong></p></th><th><p><strong>Name</strong></p></th><th><p><strong>Content</strong></p></th><th><p><strong>Stability</strong></p></th><th><p><strong>Revision Difficulty</strong></p></th></tr></thead><tbody><tr><td><p>L₀</p></td><td><p>Physical constraints layer</p></td><td><p>Thermodynamic laws, information-theoretic boundaries, causal structure</p></td><td><p>Highest</p></td><td><p>Non-revisable</p></td></tr><tr><td><p>L₁</p></td><td><p>Ontological-epistemological framework layer</p></td><td><p>The New Three Views (NC, NL, NK)</p></td><td><p>High</p></td><td><p>Extremely difficult to revise</p></td></tr><tr><td><p>L₂</p></td><td><p>Normative principles layer</p></td><td><p>RFP, NRP, REV, taboo red lines</p></td><td><p>Medium</p></td><td><p>Difficult to revise</p></td></tr><tr><td><p>L₃</p></td><td><p>Institutional design layer</p></td><td><p>Multi-Intelligence Tribunal, Universe-level IRB, Intergenerational Trust</p></td><td><p>Lower</p></td><td><p>Revisable</p></td></tr><tr><td><p>L₄</p></td><td><p>Operational protocols layer</p></td><td><p>UCS, RFD, CRV, CDI, MBCL, CSIA</p></td><td><p>Lowest</p></td><td><p>Easy to revise</p></td></tr></tbody></table></div><p>D.1.2.2 Relations Between Layers</p><p>Rule D.1.4 (Load-Bearing Relations)</p><p>Lower layers carry upper layers, and upper layers must not violate lower layers.</p><p>Formal Statement</p><p><em>∀</em><em> </em><em>i</em><em> </em><em>&lt;</em><em> </em><em>j</em><em>:</em><em> </em><em>L</em><sub><em>j</em></sub><em> </em><em> must be consistent with </em><em> </em><em>L</em><sub><em>i</em></sub></p><p>Diagram</p><pre class="diagram">+------------------------------------------------------------------+
+| Load-Bearing Relations Between the Layers of the Protocol Stack |
++------------------------------------------------------------------+
+| |
+| L₄ Operational protocols layer |
+| ↑ |
+| L₃ Institutional design layer |
+| ↑ |
+| L₂ Normative principles layer |
+| ↑ |
+| L₁ Ontological-epistemological framework layer |
+| ↑ |
+| L₀ Physical constraints layer |
+| |
+| ↑ denotes a load-bearing relation: lower layers carry upper |
+| layers |
+| |
++------------------------------------------------------------------+</pre><p>D.1.2.3 OneLoop (Versioned Rollback Loop)</p><div class="formal-block">Definition D.1.2 (OneLoop)</div><p><em>OneLoop</em><em> </em><em>≜</em><em> </em><em>VersionControl</em><em> </em><em>+</em><em> </em><em>RollbackMechanism</em><em> </em><em>+</em><em> </em><em>FeedbackIntegration</em></p><p>Rule D.1.5 (Functions of OneLoop)</p><p>OneLoop provides the following functions:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Function</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Version control</p></td><td><p>Records the version history of the protocol stack</p></td></tr><tr><td><p>Rollback mechanism</p></td><td><p>Can roll back to a previous version when a problem arises with an upper-layer rule</p></td></tr><tr><td><p>Feedback integration</p></td><td><p>Integrates practical feedback into rule revision</p></td></tr></tbody></table></div><p>D.1.3 Use of the Protocol Stack</p><p>D.1.3.1 Principles of Use</p><p>Rule D.1.6 (Principles of Use)</p><p>The use of the protocol stack follows these principles:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Principle</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Layer consistency</p></td><td><p>When using an upper-layer rule, lower-layer constraints must be observed</p></td></tr><tr><td><p>Context sensitivity</p></td><td><p>Rule application needs to consider the specific context</p></td></tr><tr><td><p>Transparency</p></td><td><p>The rule-application process should be auditable</p></td></tr><tr><td><p>Humility</p></td><td><p>Acknowledge the limitations and uncertainty of the rules</p></td></tr></tbody></table></div><p>D.1.3.2 Procedure of Use</p><p>Rule D.1.7 (Procedure of Use)</p><pre class="diagram">+------------------------------------------------------------------+
+| Protocol Stack Usage Procedure |
++------------------------------------------------------------------+
+| |
+| Step 1: Identify the layer of the problem |
+| +- Determine the protocol-stack layer involved in the problem |
+| |
+| Step 2: Check lower-layer constraints |
+| +- Confirm that the proposed plan does not violate lower-layer |
+| rules |
+| |
+| Step 3: Apply the relevant rules |
+| +- Apply the corresponding rules according to the type of |
+| problem |
+| |
+| Step 4: Record the application process |
+| +- Record the rationale and process of rule application |
+| |
+| Step 5: Evaluate the result |
+| +- Evaluate the effect of the rule application |
+| |
+| Step 6: Feedback integration |
+| +- Feed the application experience back into rule revision |
+| |
++------------------------------------------------------------------+</pre><p>D.1.3.3 Limitations of Use</p><p>Rule D.1.8 (Limitations of Use)</p><p>The use of the protocol stack has the following limitations:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Type of Limitation</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Maturity limitation</p></td><td><p>The rules are at the prototype stage and are not applicable to mandatory decisions</p></td></tr><tr><td><p>Context limitation</p></td><td><p>The rules are designed for interstellar-civilization contexts; Earth contexts require adjustment</p></td></tr><tr><td><p>Subject limitation</p></td><td><p>The rules assume multi-agent contexts; single-agent contexts require adjustment</p></td></tr><tr><td><p>Temporal limitation</p></td><td><p>The rules are oriented toward the long-range future; short-term decisions require adjustment</p></td></tr></tbody></table></div><p>D.1.4 Revision of the Protocol Stack</p><p>D.1.4.1 Principles of Revision</p><p>Rule D.1.9 (Principles of Revision)</p><p>The revision of the protocol stack follows these principles:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Principle</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Layer protection</p></td><td><p>The stability of lower-layer rules takes priority over that of upper-layer rules</p></td></tr><tr><td><p>Backward compatibility</p></td><td><p>Maintain backward compatibility as far as possible</p></td></tr><tr><td><p>Sufficient argumentation</p></td><td><p>Revisions require sufficient argumentative support</p></td></tr><tr><td><p>Versioning</p></td><td><p>All revisions must be recorded in a versioned manner</p></td></tr></tbody></table></div><p>D.1.4.2 Revision Procedure</p><p>Rule D.1.10 (Revision Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| Protocol Stack Revision Procedure |
++------------------------------------------------------------------+
+| |
+| Phase 1: Proposal |
+| +- Identify the need for revision |
+| +- Draft the revision proposal |
+| +- Submit the revision request |
+| |
+| Phase 2: Review |
+| +- Consistency check (with lower-layer rules) |
+| +- Impact assessment (on upper-layer rules) |
+| +- Expert review |
+| |
+| Phase 3: Discussion |
+| +- Consultation with stakeholders |
+| +- Public discussion |
+| +- Revision iteration |
+| |
+| Phase 4: Approval |
+| +- Final review |
+| +- Approval decision |
+| +- Version number update |
+| |
+| Phase 5: Implementation |
+| +- Release of the new version |
+| +- Transition-period management |
+| +- Monitoring of the effect |
+| |
++------------------------------------------------------------------+</pre><p>D.1.4.3 Version Number Rules</p><p>Rule D.1.11 (Version Number Rules)</p><p>The protocol stack adopts Semantic Versioning:</p><p><em>Version</em><em> </em><em>=</em><em> </em><em>MAJOR</em><em>.</em><em>MINOR</em><em>.</em><em>PATCH</em></p><div class="table-wrap"><table><thead><tr><th><p><strong>Version Type</strong></p></th><th><p><strong>Change Type</strong></p></th><th><p><strong>Example</strong></p></th></tr></thead><tbody><tr><td><p>MAJOR</p></td><td><p>Incompatible major change</p></td><td><p>A change in the core proposition of the L₁ layer</p></td></tr><tr><td><p>MINOR</p></td><td><p>Backward-compatible feature addition</p></td><td><p>New rules, weight adjustment</p></td></tr><tr><td><p>PATCH</p></td><td><p>Backward-compatible defect fix</p></td><td><p>Wording clarification, error correction</p></td></tr></tbody></table></div><p>Current Version</p><p><em>ProtocolStack Version</em><em> </em><em>=</em><em> </em><em>v</em><em>0</em><em>.</em><em>9</em><em>.</em><em>0</em></p><p>D.2 L₀ Layer Rules: Physical Constraints</p><p>Overview</p><p>The L₀ layer contains the inviolable constraints imposed by physical laws. These constraints constitute the lowest-level foundation of the protocol stack.</p><div class="formal-block">Definition D.2.1 (L₀ Layer)</div><p><em>L</em><sub><em>0</em></sub><em> </em><em>≜</em><em> </em><em>{</em><em>ThermodynamicConstraints</em><em>,</em><em> </em><em>InformationTheoreticConstraints</em><em>,</em><em> </em><em>CausalStructureConstraints</em><em>}</em></p><p>D.2.1 Thermodynamic Constraint Rules</p><p>D.2.1.1 First Law of Thermodynamics Constraint</p><p>Rule D.2.1 (Energy Conservation Constraint)</p><p>No governance plan may assume a violation of the law of energy conservation.</p><p>Formal Statement</p><p><em>∀</em><em> </em><em>Action </em><em> </em><em>a</em><em>:</em><em> </em><em>Δ</em><em>E</em><sub><em>system</em></sub><em> </em><em>+</em><em> </em><em>Δ</em><em>E</em><sub><em>environment</em></sub><em> </em><em>=</em><em> </em><em>0</em></p><p>Application Implications</p><div class="table-wrap"><table><thead><tr><th><p><strong>Implication</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Resource finiteness</p></td><td><p>Usable energy resources are finite and need to be allocated</p></td></tr><tr><td><p>Energy cost</p></td><td><p>Any action has an energy cost</p></td></tr><tr><td><p>Conversion efficiency</p></td><td><p>Energy conversion is subject to efficiency constraints</p></td></tr></tbody></table></div><p>D.2.1.2 Second Law of Thermodynamics Constraint</p><p>Rule D.2.2 (Entropy Increase Constraint)</p><p>No governance plan may assume a violation of the law of entropy increase.</p><p>Formal Statement</p><p><em>∀</em><em> </em><em>Process </em><em> </em><em>p</em><em>:</em><em> </em><em>Δ</em><em>S</em><sub><em>total</em></sub><em> </em><em>≥</em><em> </em><em>0</em></p><p>Application Implications</p><div class="table-wrap"><table><thead><tr><th><p><strong>Implication</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Irreversibility</p></td><td><p>Certain processes are thermodynamically irreversible</p></td></tr><tr><td><p>Negentropy cost</p></td><td><p>Maintaining ordered structures requires negentropy input</p></td></tr><tr><td><p>Inevitability of dissipation</p></td><td><p>Complex systems necessarily dissipate energy</p></td></tr></tbody></table></div><p>Rule D.2.3 (Negentropy Dependence)</p><p>The persistence of complex systems (including life and civilization) depends on the acquisition of negentropic flow.</p><p>Formal Statement</p><p><em>Survival</em><em>(</em><em>ComplexSystem</em><em>)</em><em> </em><em>⇒</em><em> </em><em>∃</em><em> </em><em>NegentropicFlow</em></p><p>Relationship with the New View of Life</p><p>This rule is the physical basis of the New View of Life (NL-2):</p><p><em>NL-2</em><em>:</em><em> </em><em>Life is a self-organizing process that maintains negentropy</em></p><p>D.2.1.3 Normative Implications of Thermodynamic Boundaries</p><p>Rule D.2.4 (Thermodynamic Normativity)</p><p>Thermodynamic constraints impose the following boundaries on the normative framework:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Boundary</strong></p></th><th><p><strong>Description</strong></p></th><th><p><strong>Normative Implication</strong></p></th></tr></thead><tbody><tr><td><p>Energy boundary</p></td><td><p>Usable energy is finite</p></td><td><p>Requires norms for energy allocation</p></td></tr><tr><td><p>Entropy boundary</p></td><td><p>Entropy increase is irreversible</p></td><td><p>Certain harms are unrecoverable</p></td></tr><tr><td><p>Negentropy boundary</p></td><td><p>Acquiring negentropy has a cost</p></td><td><p>Maintaining complexity requires resources</p></td></tr></tbody></table></div><p>D.2.2 Information-Theoretic Constraint Rules</p><p>D.2.2.1 Information Processing Boundaries</p><p>Rule D.2.5 (Landauer’s Principle)</p><p>Information erasure has a minimum energy cost.</p><p>Formal Statement</p><p><em>E</em><sub><em>min</em></sub><em> </em><em>=</em><em> </em><em>k</em><sub><em>B</em></sub><em> </em><em>T</em><em> </em><em>ln</em><em>2</em><em> </em><em> per bit erased</em></p><p>Where <em>k</em><sub><em>B</em></sub> is the Boltzmann constant and <em>T</em> is the temperature.</p><p>Application Implications</p><div class="table-wrap"><table><thead><tr><th><p><strong>Implication</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Computational cost</p></td><td><p>Computation has a minimum energy cost</p></td></tr><tr><td><p>Information preservation</p></td><td><p>Information preservation requires energy</p></td></tr><tr><td><p>Forgetting cost</p></td><td><p>“Forgetting” also has a thermodynamic cost</p></td></tr></tbody></table></div><p>D.2.2.2 Channel Capacity Boundaries</p><p>Rule D.2.6 (Shannon’s Theorem)</p><p>The maximum transmission rate of a channel is limited by the channel capacity.</p><p>Formal Statement</p><p><em>C</em><em> </em><em>=</em><em> </em><em>B</em><em> </em><em>log</em><sub><em>2</em></sub><em>(</em><em>1</em><em> </em><em>+</em><em> </em><em>S</em><em>⁄</em><em>N</em><em>)</em></p><p>Where <em>C</em> is the channel capacity, <em>B</em> is the bandwidth, and <em>S</em><em>/</em><em>N</em> is the signal-to-noise ratio.</p><p>Application Implications</p><div class="table-wrap"><table><thead><tr><th><p><strong>Implication</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Communication limits</p></td><td><p>Interstellar communication is limited by distance and energy</p></td></tr><tr><td><p>Coordination limits</p></td><td><p>Large-scale coordination is limited by information transmission</p></td></tr><tr><td><p>Delay constraints</p></td><td><p>Information transmission involves delay (light-speed limit)</p></td></tr></tbody></table></div><p>D.2.2.3 Information Conservation</p><p>Rule D.2.7 (Information Conservation)</p><p>In a closed system, information (in the quantum sense) is conserved.</p><p>Formal Statement</p><p><em>UnitaryEvolution</em><em>:</em><em> </em><em>|</em><em>ψ</em><em>(</em><em>t</em><sub><em>1</em></sub><em>)</em><em>⟩</em><em>=</em><em> </em><em>U</em><em>|</em><em>ψ</em><em>(</em><em>t</em><sub><em>0</em></sub><em>)</em><em>⟩</em><em>,</em><em> </em><em>U</em><em>d</em><em>a</em><em>g</em><em>g</em><em>e</em><em>r</em><em> </em><em>U</em><em> </em><em>=</em><em> </em><em>I</em></p><p>Application Implications</p><div class="table-wrap"><table><thead><tr><th><p><strong>Implication</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Information traceability</p></td><td><p>In principle, information can be traced</p></td></tr><tr><td><p>Practical limits</p></td><td><p>But thermodynamic noise usually makes tracing infeasible in practice</p></td></tr></tbody></table></div><p>D.2.3 Causal Structure Constraint Rules</p><p>D.2.3.1 Light-Speed Limit</p><p>Rule D.2.8 (Light-Speed Upper Bound)</p><p>The propagation speed of causal influence does not exceed the speed of light.</p><p>Formal Statement</p><p><em>∀</em><em> </em><em>CausalInfluence</em><em>:</em><em> </em><em>v</em><em> </em><em>≤</em><em> </em><em>c</em></p><p>Application Implications</p><div class="table-wrap"><table><thead><tr><th><p><strong>Implication</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Interstellar delay</p></td><td><p>Interstellar communication and coordination involve inherent delay</p></td></tr><tr><td><p>Locality</p></td><td><p>Simultaneous coordination over long distances is impossible</p></td></tr><tr><td><p>Necessity of autonomy</p></td><td><p>Long-distance systems require a certain capacity for autonomy</p></td></tr></tbody></table></div><p>D.2.3.2 Causal Order Constraint</p><p>Rule D.2.9 (Causal Order)</p><p>Causal relations have a temporal order: causes precede effects.</p><p>Formal Statement</p><p><em>Cause</em><em>(</em><em>A</em><em>,</em><em> </em><em>B</em><em>)</em><em> </em><em>⇒</em><em> </em><em>t</em><sub><em>A</em></sub><em> </em><em>&lt;</em><em> </em><em>t</em><sub><em>B</em></sub></p><p>Application Implications</p><div class="table-wrap"><table><thead><tr><th><p><strong>Implication</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Responsibility attribution</p></td><td><p>Responsibility attribution requires causal-chain analysis</p></td></tr><tr><td><p>Priority of prevention</p></td><td><p>Prevention is superior to remedy (temporal asymmetry)</p></td></tr><tr><td><p>Irreversibility</p></td><td><p>Certain causal processes are irreversible</p></td></tr></tbody></table></div><p>D.2.3.3 Normative Implications of the Causal Structure</p><p>Rule D.2.10 (Causal Normativity)</p><p>The causal structure imposes the following boundaries on the normative framework:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Boundary</strong></p></th><th><p><strong>Description</strong></p></th><th><p><strong>Normative Implication</strong></p></th></tr></thead><tbody><tr><td><p>Temporal boundary</p></td><td><p>The past cannot be changed</p></td><td><p>Backward-looking responsibility is limited</p></td></tr><tr><td><p>Spatial boundary</p></td><td><p>Light-speed limit</p></td><td><p>Remote coordination requires special mechanisms</p></td></tr><tr><td><p>Causal boundary</p></td><td><p>The traceability of causal chains</p></td><td><p>The possibility of responsibility attribution</p></td></tr></tbody></table></div><p>D.2.4 Non-Revisability Statement for the L₀ Layer</p><p>D.2.4.1 Non-Revisability Statement</p><p>Rule D.2.11 (L₀ Non-Revisability)</p><p>L₀-layer rules are based on physical laws and are non-revisable within the protocol-stack framework.</p><p>Formal Statement</p><p><em>Revisable</em><em>(</em><em>L</em><sub><em>0</em></sub><em>)</em><em> </em><em>=</em><em> </em><em>False</em></p><p>Exception Clause</p><p><em>Exception</em><em>:</em><em> </em><em>If the scientific consensus changes fundamentally, the L₀ layer needs to be updated accordingly</em></p><p>D.2.4.2 Dependence on Scientific Consensus</p><p>Rule D.2.12 (Dependence on Scientific Consensus)</p><p>The content of L₀-layer rules depends on the scientific consensus of contemporary physics.</p><p>Procedure</p><ol><li>Periodically review the consistency between L₀-layer rules and the scientific consensus</li><li>If the scientific consensus changes, initiate the L₀-layer update procedure</li><li>An L₀-layer update will trigger a consistency check of the entire protocol stack</li></ol><p>D.2.4.3 L₀ Layer Boundary Statement</p><p>Rule D.2.13 (L₀ Layer Boundaries)</p><p>The boundary statement for L₀-layer rules is as follows:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Boundary Type</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Applicability boundary</p></td><td><p>Applies to situations at macroscopic scales where the classical approximation is valid</p></td></tr><tr><td><p>Theoretical boundary</p></td><td><p>May require modification under extreme conditions (e.g., in the domain of quantum gravity)</p></td></tr><tr><td><p>Interpretive boundary</p></td><td><p>This treatise’s interpretation of physical laws follows mainstream physics</p></td></tr></tbody></table></div><p>D.3 L₁ Layer Rules: Ontology-Epistemology</p><p>Overview</p><p>The L₁ layer contains the ontological and epistemological framework of this treatise, namely the “New Three Views” (New Cosmology, New View of Life, New View of Cognition).</p><div class="formal-block">Definition D.3.1 (L₁ Layer)</div><p><em>L</em><sub><em>1</em></sub><em> </em><em>≜</em><em> </em><em>{</em><em>NC</em><em>(</em><em>New Cosmology</em><em>)</em><em>,</em><em> </em><em>NL</em><em>(</em><em>New View of Life</em><em>)</em><em>,</em><em> </em><em>NK</em><em>(</em><em>New View of Cognition</em><em>)</em><em>}</em></p><p>D.3.1 New Cosmology Rules</p><p>D.3.1.1 Core Propositions of the New Cosmology</p><p>Rule D.3.1 (Core Propositions of the New Cosmology)</p><p>The New Cosmology contains three core propositions:</p><p>NC-1: The Relationality Proposition</p><p><em>NC-1</em><em>:</em><em> </em><em>∀</em><em> </em><em>x</em><em>:</em><em> </em><em>Properties</em><em>(</em><em>x</em><em>)</em><em> </em><em>=</em><em> </em><em>f</em><em>(</em><em>Relations</em><em>(</em><em>x</em><em>)</em><em>)</em></p><p>The properties of an entity are determined by its relations, not independently of them.</p><p>NC-2: The Process Proposition</p><p><em>NC-2</em><em>:</em><em> </em><em>∀</em><em> </em><em>x</em><em>:</em><em> </em><em>Being</em><em>(</em><em>x</em><em>)</em><em> </em><em>=</em><em> </em><em>Becoming</em><em>(</em><em>x</em><em>)</em></p><p>To be is to be a process; static entities are abstractions of processes.</p><p>NC-3: The Participation Proposition</p><p><em>NC-3</em><em>:</em><em> </em><em>∀</em><em> </em><em>Observation</em><em>:</em><em> </em><em>Observation</em><em> </em><em>⊂</em><em> </em><em>Participation</em></p><p>Observation is participation; there is no purely passive observation.</p><p>D.3.1.2 Constraints of the New Cosmology</p><p>Rule D.3.2 (NC Constraints)</p><p>The New Cosmology imposes the following constraints on upper-layer rules:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Constraint</strong></p></th><th><p><strong>Description</strong></p></th><th><p><strong>Impact on Upper Layers</strong></p></th></tr></thead><tbody><tr><td><p>Relational constraint</p></td><td><p>May not assume properties independent of relations</p></td><td><p>Affects the definition of subjecthood</p></td></tr><tr><td><p>Process constraint</p></td><td><p>May not assume static, eternal entities</p></td><td><p>Affects the temporal understanding of rights</p></td></tr><tr><td><p>Participation constraint</p></td><td><p>May not assume a purely spectator standpoint</p></td><td><p>Affects the understanding of cognition and decision</p></td></tr></tbody></table></div><p>D.3.1.3 Application Rules of the New Cosmology</p><p>Rule D.3.3 (NC Application)</p><p>The following rules are followed when applying the New Cosmology:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Application Scenario</strong></p></th><th><p><strong>Rule</strong></p></th></tr></thead><tbody><tr><td><p>Subject definition</p></td><td><p>Subjecthood is determined by position in the relational network</p></td></tr><tr><td><p>Understanding of rights</p></td><td><p>Rights are dynamic and processual</p></td></tr><tr><td><p>Assessment of observation</p></td><td><p>Any assessment involves participation and intervention</p></td></tr></tbody></table></div><p>D.3.2 New View of Life Rules</p><p>D.3.2.1 Core Propositions of the New View of Life</p><p>Rule D.3.4 (Core Propositions of the New View of Life)</p><p>The New View of Life contains three core propositions:</p><p>NL-1: The Substrate-Crossing Proposition</p><p><em>NL-1</em><em>:</em><em> </em><em>Life</em><em> </em><em>not</em><em> </em><em>⊂</em><em> </em><em>CarbonBased</em></p><p>Life is not limited to carbon-based organisms and may exist in various physical substrates.</p><p>NL-2: The Negentropy Proposition</p><p><em>NL-2</em><em>:</em><em> </em><em>Life</em><em> </em><em>=</em><em> </em><em>NegentropyMaintaining self-organization</em></p><p>Life is a self-organizing process that maintains negentropy.</p><p>NL-3: The Continuum Proposition</p><p><em>NL-3</em><em>:</em><em> </em><em>Consciousness</em><em> </em><em>∈</em><em>[</em><em>0</em><em>,</em><em> </em><em>1</em><em>]</em><em> </em><em> (degree, not binary)</em></p><p>Consciousness and subjecthood are gradual, not binary.</p><p>D.3.2.2 Constraints of the New View of Life</p><p>Rule D.3.5 (NL Constraints)</p><p>The New View of Life imposes the following constraints on upper-layer rules:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Constraint</strong></p></th><th><p><strong>Description</strong></p></th><th><p><strong>Impact on Upper Layers</strong></p></th></tr></thead><tbody><tr><td><p>Substrate-crossing constraint</p></td><td><p>May not assume that life is limited to a particular substrate</p></td><td><p>Affects the definition of the scope of subjects</p></td></tr><tr><td><p>Negentropy constraint</p></td><td><p>Complex systems require negentropy for maintenance</p></td><td><p>Affects the understanding of responsibility</p></td></tr><tr><td><p>Degree constraint</p></td><td><p>May not assume that subjecthood is binary</p></td><td><p>Affects the design of rights allocation</p></td></tr></tbody></table></div><p>D.3.2.3 Application Rules of the New View of Life</p><p>Rule D.3.6 (NL Application)</p><p>The following rules are followed when applying the New View of Life:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Application Scenario</strong></p></th><th><p><strong>Rule</strong></p></th></tr></thead><tbody><tr><td><p>Subject identification</p></td><td><p>Use UCS to assess the degree of subjecthood</p></td></tr><tr><td><p>Attribution of responsibility</p></td><td><p>Responsibility is related to negentropy maintenance</p></td></tr><tr><td><p>Allocation of rights</p></td><td><p>The degree of rights is related to the degree of subjecthood</p></td></tr></tbody></table></div><p>D.3.3 New View of Cognition Rules</p><p>D.3.3.1 Core Propositions of the New View of Cognition</p><p>Rule D.3.7 (Core Propositions of the New View of Cognition)</p><p>The New View of Cognition contains four core propositions:</p><p>NK-1: Participatory Cognition</p><p><em>NK-1</em><em>:</em><em> </em><em>Cognition</em><em> </em><em>=</em><em> </em><em>Interaction</em><em>(</em><em>Agent</em><em>,</em><em> </em><em>Environment</em><em>)</em></p><p>Cognition is a process of interaction between the subject and the environment, not passive reception.</p><p>NK-2: Social Cognition</p><p><em>NK-2</em><em>:</em><em> </em><em>Knowledge</em><em> </em><em>=</em><em> </em><em>f</em><em>(</em><em>SocialProcess</em><em>)</em></p><p>Knowledge is a product of social processes, not independent individual discovery.</p><p>NK-3: Deep Uncertainty</p><p><em>NK-3</em><em>:</em><em> </em><em>∃</em><em> </em><em>Situations</em><em>:</em><em> </em><em>¬</em><em> </em><em>Probabilizable</em><em>(</em><em>Outcomes</em><em>)</em></p><p>There exist situations of deep uncertainty in which probabilities cannot be assigned.</p><p>NK-4: Negotiated Standards</p><p><em>NK-4</em><em>:</em><em> </em><em>RationalStandards</em><em> </em><em>=</em><em> </em><em>Outcome</em><em>(</em><em>Negotiation</em><em>)</em></p><p>Rational standards are products of negotiation, not given a priori.</p><p>D.3.3.2 Constraints of the New View of Cognition</p><p>Rule D.3.8 (NK Constraints)</p><p>The New View of Cognition imposes the following constraints on upper-layer rules:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Constraint</strong></p></th><th><p><strong>Description</strong></p></th><th><p><strong>Impact on Upper Layers</strong></p></th></tr></thead><tbody><tr><td><p>Participation constraint</p></td><td><p>May not assume purely objective cognition</p></td><td><p>Affects the design of assessment</p></td></tr><tr><td><p>Social constraint</p></td><td><p>May not assume independent individual knowledge</p></td><td><p>Affects the design of negotiation mechanisms</p></td></tr><tr><td><p>Uncertainty constraint</p></td><td><p>May not assume that all situations can be probabilized</p></td><td><p>Affects the design of decision procedures</p></td></tr><tr><td><p>Negotiation constraint</p></td><td><p>May not assume a priori rational standards</p></td><td><p>Affects the procedure for setting standards</p></td></tr></tbody></table></div><p>D.3.3.3 Application Rules of the New View of Cognition</p><p>Rule D.3.9 (NK Application)</p><p>The following rules are followed when applying the New View of Cognition:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Application Scenario</strong></p></th><th><p><strong>Rule</strong></p></th></tr></thead><tbody><tr><td><p>Knowledge claims</p></td><td><p>Require social verification and negotiation</p></td></tr><tr><td><p>Decision-making</p></td><td><p>Need to consider deep uncertainty</p></td></tr><tr><td><p>Standard setting</p></td><td><p>Require multi-party negotiation</p></td></tr></tbody></table></div><p>D.3.4 L₁ Layer Revision Procedure</p><p>D.3.4.1 Conditions for Revision</p><p>Rule D.3.10 (L₁ Revision Conditions)</p><p>L₁-layer revisions are initiated only under the following conditions:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Condition</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Major argumentative defect</p></td><td><p>A fundamental defect is found in the argumentation of a core proposition</p></td></tr><tr><td><p>Empirical refutation</p></td><td><p>Strong empirical evidence contradicts a core proposition</p></td></tr><tr><td><p>Scientific progress</p></td><td><p>Major scientific progress requires revision of the ontological basis</p></td></tr><tr><td><p>New situations</p></td><td><p>New situations arise that the current framework cannot handle</p></td></tr></tbody></table></div><p>D.3.4.2 Revision Procedure</p><p>Rule D.3.11 (L₁ Revision Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| L₁ Layer Revision Procedure |
++------------------------------------------------------------------+
+| |
+| Phase 1: Problem identification |
+| +- Record the problem that triggers the need for revision |
+| +- Assess the severity of the problem |
+| +- Confirm that the problem indeed originates from the L₁ layer|
+| rather than an upper layer |
+| |
+| Phase 2: Alternative development |
+| +- Develop alternative L₁-layer propositions |
+| +- Argue for the superiority of the alternatives |
+| +- Assess the impact of the alternatives on upper layers |
+| |
+| Phase 3: Expert review |
+| +- Assemble an interdisciplinary expert committee |
+| +- Conduct in-depth review and debate |
+| +- Form review opinions |
+| |
+| Phase 4: Public discussion |
+| +- Publish the revision proposal |
+| +- Solicit opinions from the academic community |
+| +- Integrate feedback |
+| |
+| Phase 5: Impact assessment |
+| +- Assess the impact on the L₂ layer |
+| +- Assess the impact on the L₃ layer |
+| +- Assess the impact on the L₄ layer |
+| +- Formulate a transition plan |
+| |
+| Phase 6: Final decision |
+| +- Synthesize all review opinions |
+| +- Make the revision decision |
+| +- Update the MAJOR version number |
+| |
++------------------------------------------------------------------+</pre><p>D.3.4.3 L₁ Layer Consistency Requirements</p><p>Rule D.3.12 (L₁ Internal Consistency)</p><p>The New Three Views must maintain internal consistency among themselves.</p><p>Formal Statement</p><p><em>Consistent</em><em>(</em><em>NC</em><em>,</em><em> </em><em>NL</em><em>,</em><em> </em><em>NK</em><em>)</em></p><p>Key Points of Consistency</p><div class="table-wrap"><table><thead><tr><th><p><strong>Relation</strong></p></th><th><p><strong>Consistency Requirement</strong></p></th></tr></thead><tbody><tr><td><p>NC-NL</p></td><td><p>Relational ontology is compatible with a substrate-crossing view of life</p></td></tr><tr><td><p>NC-NK</p></td><td><p>A participatory universe is compatible with participatory cognition</p></td></tr><tr><td><p>NL-NK</p></td><td><p>Gradual subjecthood is compatible with social cognition</p></td></tr></tbody></table></div><p>D.4 L₂ Layer Rules: Normative Principles</p><p>Overview</p><p>The L₂ layer contains the normative principles derived from the L₁ layer, which constitute the core of “Cosmic Responsibility Ethics.”</p><div class="formal-block">Definition D.4.1 (L₂ Layer)</div><p><em>L</em><sub><em>2</em></sub><em> </em><em>≜</em><em> </em><em>{</em><em>RFP</em><em>,</em><em> </em><em>NRP</em><em>,</em><em> </em><em>REV</em><em>,</em><em> </em><em>FRL</em><em>}</em></p><p>Where:</p><ul><li>RFP: Recursive Freedom Principle</li><li>NRP: Negentropy Responsibility Principle</li><li>REV: Reversibility Principle</li><li>FRL: Forbidden Red Lines</li></ul><p>D.4.1 Recursive Freedom Principle Rules</p><p>D.4.1.1 Definition of the Recursive Freedom Principle</p><p>Rule D.4.1 (RFP Definition)</p><p><em>RFP</em><em>:</em><em> </em><em>Systematic reduction of the possibility space morally requires justification</em></p><p>Formal Statement</p><p><em>∀</em><em> </em><em>Action </em><em> </em><em>a</em><em>:</em><em> </em><em>RFD</em><em>(</em><em>a</em><em>)</em><em> </em><em>&lt;</em><em> </em><em>-</em><em>θ</em><em> </em><em>⇒</em><em> </em><em>Requires</em><em>(</em><em>Justification</em><em>(</em><em>a</em><em>)</em><em>)</em></p><p>Where <em>θ</em> is the acceptable threshold for reduction of the possibility space.</p><p>D.4.1.2 Constraints of RFP</p><p>Rule D.4.2 (RFP Constraints)</p><p>The Recursive Freedom Principle imposes the following constraints:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Constraint</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Reduction constraint</p></td><td><p>A net reduction of the possibility space caused by an action requires justification</p></td></tr><tr><td><p>Recursive constraint</p></td><td><p>Consider the impact on the future space of choices</p></td></tr><tr><td><p>Multi-subject constraint</p></td><td><p>Consider the impact on all affected subjects</p></td></tr></tbody></table></div><p>D.4.1.3 Application Rules of RFP</p><p>Rule D.4.3 (RFP Application)</p><pre class="diagram">+------------------------------------------------------------------+
+| RFP Application Procedure |
++------------------------------------------------------------------+
+| |
+| Step 1: Identify the action |
+| +- Specify the action to be assessed and its boundaries |
+| |
+| Step 2: Identify affected subjects |
+| +- Use UCS to identify the affected subjects |
+| |
+| Step 3: Assess the change in the possibility space |
+| +- Use the RFD indicator to assess the change in the |
+| possibility space |
+| |
+| Step 4: Determine whether justification is needed |
+| +- If RFD ≥ 0: no additional justification needed |
+| +- If -θ ≤ RFD &lt; 0: moderate justification needed |
+| +- If RFD &lt; -θ: strong justification needed |
+| |
+| Step 5: Provide justification (if needed) |
+| +- Argue for the necessity of the action |
+| +- Argue that there is no alternative with less reduction |
+| +- Argue that the benefits exceed the reduction |
+| |
+| Step 6: Record and audit |
+| +- Record the assessment process and the rationale for |
+| justification |
+| |
++------------------------------------------------------------------+</pre><p>D.4.1.4 Threshold Setting for RFP</p><p>Rule D.4.4 (RFP Thresholds)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Threshold</strong></p></th><th><p><strong>RFD Range</strong></p></th><th><p><strong>Justification Requirement</strong></p></th></tr></thead><tbody><tr><td><p>No justification needed</p></td><td><p>RFD ≥ 0</p></td><td><p>None</p></td></tr><tr><td><p>Mild justification</p></td><td><p>-0.2 ≤ RFD &lt; 0</p></td><td><p>State the reason</p></td></tr><tr><td><p>Moderate justification</p></td><td><p>-0.5 ≤ RFD &lt; -0.2</p></td><td><p>Detailed argumentation</p></td></tr><tr><td><p>Strong justification</p></td><td><p>RFD &lt; -0.5</p></td><td><p>Complete argumentation + analysis of alternatives</p></td></tr></tbody></table></div><p>D.4.2 Negentropy Responsibility Principle Rules</p><p>D.4.2.1 Definition of the Negentropy Responsibility Principle</p><p>Rule D.4.5 (NRP Definition)</p><p><em>NRP</em><em>:</em><em> </em><em>The greater the negentropic organizing capacity, the greater the responsibility to maintain complexity</em></p><p>Formal Statement</p><p><em>Responsibility</em><em>(</em><em>x</em><em>)</em><em> </em><em>∝</em><em> </em><em>NegentropyCapacity</em><em>(</em><em>x</em><em>)</em></p><p>D.4.2.2 Constraints of NRP</p><p>Rule D.4.6 (NRP Constraints)</p><p>The Negentropy Responsibility Principle imposes the following constraints:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Constraint</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Capacity constraint</p></td><td><p>Responsibility is related to capacity</p></td></tr><tr><td><p>Complexity constraint</p></td><td><p>There is a responsibility to maintain rather than reduce complexity</p></td></tr><tr><td><p>Ecological constraint</p></td><td><p>There is a responsibility to maintain the negentropy network</p></td></tr></tbody></table></div><p>D.4.2.3 Application Rules of NRP</p><p>Rule D.4.7 (NRP Application)</p><pre class="diagram">+------------------------------------------------------------------+
+| NRP Application Procedure |
++------------------------------------------------------------------+
+| |
+| Step 1: Identify the subject |
+| +- Specify the subject to which responsibility is attributed |
+| |
+| Step 2: Assess negentropic capacity |
+| +- Assess the subject&#x27;s negentropic organizing capacity |
+| |
+| Step 3: Determine the degree of responsibility |
+| +- Determine the degree of responsibility according to |
+| capacity |
+| |
+| Step 4: Identify the content of responsibility |
+| +- Maintain one&#x27;s own complexity |
+| +- Maintain the negentropy network on which one depends |
+| +- Avoid reducing overall complexity |
+| |
+| Step 5: Assess fulfillment of responsibility |
+| +- Use indicators such as CDI to assess the fulfillment of |
+| responsibility |
+| |
++------------------------------------------------------------------+</pre><p>D.4.2.4 NRP and Levels of Capacity</p><p>Rule D.4.8 (NRP Capacity Levels)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Capacity Level</strong></p></th><th><p><strong>Description</strong></p></th><th><p><strong>Degree of Responsibility</strong></p></th></tr></thead><tbody><tr><td><p>Individual</p></td><td><p>Individual subjects</p></td><td><p>Basic responsibility</p></td></tr><tr><td><p>Organization</p></td><td><p>Organizations and institutions</p></td><td><p>Medium responsibility</p></td></tr><tr><td><p>Society</p></td><td><p>Societies and states</p></td><td><p>Higher responsibility</p></td></tr><tr><td><p>Civilization</p></td><td><p>Civilization as a whole</p></td><td><p>Highest responsibility</p></td></tr></tbody></table></div><p>D.4.3 Reversibility Principle Rules</p><p>D.4.3.1 Definition of the Reversibility Principle</p><p>Rule D.4.9 (REV Definition)</p><p><em>REV</em><em>:</em><em> </em><em>Under otherwise equal conditions, prefer the action with higher reversibility</em></p><p>Formal Statement</p><p><em>∀</em><em> </em><em>a</em><sub><em>1</em></sub><em>,</em><em> </em><em>a</em><sub><em>2</em></sub><em>:</em><em> </em><em>Outcome</em><em>(</em><em>a</em><sub><em>1</em></sub><em>)</em><em> </em><em>≈</em><em> </em><em>Outcome</em><em>(</em><em>a</em><sub><em>2</em></sub><em>)</em><em> </em><em>∧</em><em>Rev</em><em>(</em><em>a</em><sub><em>1</em></sub><em>)</em><em> </em><em>&gt;</em><em> </em><em>Rev</em><em>(</em><em>a</em><sub><em>2</em></sub><em>)</em><em> </em><em>⇒</em><em> </em><em>a</em><sub><em>1</em></sub><em> </em><em>succ</em><em>a</em><sub><em>2</em></sub></p><p>D.4.3.2 Constraints of REV</p><p>Rule D.4.10 (REV Constraints)</p><p>The Reversibility Principle imposes the following constraints:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Constraint</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Priority constraint</p></td><td><p>Reversible actions take priority over irreversible actions</p></td></tr><tr><td><p>Buffer constraint</p></td><td><p>Set a safety buffer for irreversible actions</p></td></tr><tr><td><p>Testing constraint</p></td><td><p>Small-scale testing is required before large-scale irreversible actions</p></td></tr></tbody></table></div><p>D.4.3.3 Application Rules of REV</p><p>Rule D.4.11 (REV Application)</p><pre class="diagram">+------------------------------------------------------------------+
+| REV Application Procedure |
++------------------------------------------------------------------+
+| |
+| Step 1: Identify action options |
+| +- List the possible action options |
+| |
+| Step 2: Assess reversibility |
+| +- Assess the degree of reversibility of each option |
+| |
+| Step 3: Assess expected outcomes |
+| +- Assess the expected outcome of each option |
+| |
+| Step 4: Apply the REV decision rule |
+| +- If the outcomes are similar, choose the option with higher |
+| | reversibility |
+| +- If the irreversible action is significantly better, |
+| | additional justification is needed |
+| +- Consider setting reversibility safeguards |
+| |
+| Step 5: Design a rollback mechanism |
+| +- Design a possible rollback mechanism for the chosen action |
+| |
++------------------------------------------------------------------+</pre><p>D.4.3.4 REV and Levels of Irreversibility</p><p>Rule D.4.12 (Levels of Irreversibility)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Level</strong></p></th><th><p><strong>Description</strong></p></th><th><p><strong>Requirement</strong></p></th></tr></thead><tbody><tr><td><p>R1</p></td><td><p>Fully reversible</p></td><td><p>No special requirement</p></td></tr><tr><td><p>R2</p></td><td><p>Highly reversible</p></td><td><p>Record the rollback plan</p></td></tr><tr><td><p>R3</p></td><td><p>Partially reversible</p></td><td><p>Requires justification</p></td></tr><tr><td><p>R4</p></td><td><p>Lower reversibility</p></td><td><p>Requires strong justification</p></td></tr><tr><td><p>R5</p></td><td><p>Basically irreversible</p></td><td><p>Requires extremely strong justification + taboo-red-line check</p></td></tr></tbody></table></div><p>D.4.4 Forbidden Red Line Rules</p><p>D.4.4.1 Definition of Forbidden Red Lines</p><p>Rule D.4.13 (FRL Definition)</p><p><em>FRL</em><em>:</em><em> </em><em>Certain actions are prohibited under all circumstances</em></p><p>Formal Statement</p><div class="equation"><em>∃</em><em> </em><em>Actions </em><em> </em><em>A</em><em>:</em><em> </em><em>∀</em><em> </em><em>Context </em><em> </em><em>c</em><em>:</em><em> </em><em>¬</em><em> </em><em>Permissible</em><em>(</em><em>A</em><em>,</em><em> </em><em>c</em><em>)</em></div><p>D.4.4.2 List of Forbidden Red Lines</p><p>Rule D.4.14 (FRL List)</p><p>The following actions constitute forbidden red lines:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Number</strong></p></th><th><p><strong>Forbidden Red Line</strong></p></th><th><p><strong>Rationale</strong></p></th></tr></thead><tbody><tr><td><p>FRL-1</p></td><td><p>Deliberate extinction of a type of conscious subject</p></td><td><p>Irreversibly eliminates an entire subject type</p></td></tr><tr><td><p>FRL-2</p></td><td><p>Systematic elimination of the future possibility space</p></td><td><p>Fundamentally reduces future choices</p></td></tr><tr><td><p>FRL-3</p></td><td><p>Irreversible destruction of the diversity of the information ecology</p></td><td><p>Eliminates cognitive diversity</p></td></tr><tr><td><p>FRL-4</p></td><td><p>Forcible alteration of the core values of all subjects</p></td><td><p>Eliminates value diversity</p></td></tr><tr><td><p>FRL-5</p></td><td><p>Irreversible blocking of the possibility of cosmic exploration</p></td><td><p>Closes off paths of civilizational development</p></td></tr></tbody></table></div><p>D.4.4.3 Application Rules of FRL</p><p>Rule D.4.15 (FRL Application)</p><pre class="diagram">+------------------------------------------------------------------+
+| FRL Check Procedure |
++------------------------------------------------------------------+
+| |
+| Step 1: FRL screening |
+| +- Check whether the action may trigger any forbidden red line |
+| |
+| Step 2: If not triggered |
+| +- Continue with the normal RFP/NRP/REV assessment |
+| |
+| Step 3: If it may be triggered |
+| +- Analyze in detail the relation of the action to the |
+| | forbidden red line |
+| +- Assess whether it indeed constitutes a violation of a |
+| | forbidden red line |
+| +- Assemble an expert committee for review |
+| |
+| Step 4: If triggering is confirmed |
+| +- The action is prohibited |
+| +- Regardless of any justification |
+| +- Record the decision and the rationale |
+| |
+| Step 5: If a borderline case exists |
+| +- Submit it to the Multi-Intelligence Tribunal for |
+| | deliberation |
+| +- Follow the Tribunal&#x27;s ruling |
+| |
++------------------------------------------------------------------+</pre><p>D.4.4.4 Absoluteness Statement for FRL</p><p>Rule D.4.16 (Absoluteness of FRL)</p><p>Forbidden red lines have absolute priority and may not be overridden by other considerations.</p><p><em>∀</em><em> </em><em>Justification </em><em> </em><em>J</em><em>:</em><em> </em><em>¬</em><em>(</em><em>J</em><em> </em><em>⇒</em><em> </em><em>Override</em><em>(</em><em>FRL</em><em>)</em><em>)</em></p><p>Exception Clause</p><p>The only exception is that preventing the violation of one forbidden red line may require tolerating the partial triggering of another (lesser) forbidden red line. Such cases require the highest level of deliberation.</p><p>D.4.5 L₂ Layer Revision Procedure</p><p>D.4.5.1 Conditions for Revision</p><p>Rule D.4.17 (L₂ Revision Conditions)</p><p>L₂-layer revisions are initiated under the following conditions:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Condition</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Argumentative defect</p></td><td><p>A defect is found in the argumentation of a normative principle</p></td></tr><tr><td><p>Internal conflict</p></td><td><p>An irreconcilable conflict arises among the principles</p></td></tr><tr><td><p>New situations</p></td><td><p>New situations arise that the current principles cannot handle</p></td></tr><tr><td><p>L₁ change</p></td><td><p>A revision of the L₁ layer requires a corresponding adjustment of the L₂ layer</p></td></tr></tbody></table></div><p>D.4.5.2 Revision Procedure</p><p>Rule D.4.18 (L₂ Revision Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| L₂ Layer Revision Procedure |
++------------------------------------------------------------------+
+| |
+| Phase 1: Problem identification |
+| +- Record the problem that triggers the need for revision |
+| +- Confirm that the problem indeed originates from the L₂ layer|
+| |
+| Phase 2: Consistency check |
+| +- Check consistency with the L₀ layer |
+| +- Check consistency with the L₁ layer |
+| |
+| Phase 3: Alternative development |
+| +- Develop alternative formulations of the normative principles|
+| +- Argue for the superiority of the alternatives |
+| |
+| Phase 4: Ethical review |
+| +- Conduct a review of the normative argumentation |
+| +- Engage in dialogue with existing ethical traditions |
+| |
+| Phase 5: Impact assessment |
+| +- Assess the impact on the L₃ layer |
+| +- Assess the impact on the L₄ layer |
+| |
+| Phase 6: Final decision |
+| +- Synthesize all review opinions |
+| +- Update the MAJOR or MINOR version number |
+| |
++------------------------------------------------------------------+</pre><p>D.4.5.3 L₂ Layer Consistency Requirements</p><p>Rule D.4.19 (L₂ Internal Consistency)</p><p>The normative principles must maintain internal consistency among themselves.</p><p>Consistency Matrix</p><div class="table-wrap"><table><thead><tr><th></th><th><p><strong>RFP</strong></p></th><th><p><strong>NRP</strong></p></th><th><p><strong>REV</strong></p></th><th><p><strong>FRL</strong></p></th></tr></thead><tbody><tr><td><p>RFP</p></td><td><p>—</p></td><td><p>Compatible</p></td><td><p>Compatible</p></td><td><p>FRL priority</p></td></tr><tr><td><p>NRP</p></td><td><p>Compatible</p></td><td><p>—</p></td><td><p>Compatible</p></td><td><p>FRL priority</p></td></tr><tr><td><p>REV</p></td><td><p>Compatible</p></td><td><p>Compatible</p></td><td><p>—</p></td><td><p>FRL priority</p></td></tr><tr><td><p>FRL</p></td><td><p>Priority</p></td><td><p>Priority</p></td><td><p>Priority</p></td><td><p>—</p></td></tr></tbody></table></div><p>Priority Rule</p><p><em>Priority</em><em>:</em><em> </em><em>FRL</em><em> </em><em>&gt;</em><em> </em><em>RFP</em><em> </em><em>&gt;</em><em> </em><em>NRP</em><em> </em><em>&gt;</em><em> </em><em>REV</em></p><p>D.5 L₃ Layer Rules: Institutional Design</p><p>Overview</p><p>The L₃ layer contains the institutional designs that implement the normative principles of the L₂ layer.</p><div class="formal-block">Definition D.5.1 (L₃ Layer)</div><p><em>L</em><sub><em>3</em></sub><em> </em><em>≜</em><em> </em><em>{</em><em>MIT</em><em>,</em><em> </em><em>U-IRB</em><em>,</em><em> </em><em>IGT</em><em>,</em><em> </em><em>PSMC</em><em>}</em></p><p>Where:</p><ul><li>MIT: Multi-Intelligence Tribunal</li><li>U-IRB: Universe-level Institutional Review Board</li><li>IGT: Intergenerational Trust</li><li>PSMC: Protocol Stack Management Committee</li></ul><p>D.5.1 Multi-Intelligence Tribunal Rules</p><p>D.5.1.1 Definition of MIT</p><p>Rule D.5.1 (MIT Definition)</p><p><em>MIT</em><em> </em><em>≜</em><em> </em><em>a body for dispute resolution and normative interpretation across intelligence types</em></p><p>D.5.1.2 Composition of MIT</p><p>Rule D.5.2 (MIT Composition)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Component</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Human representatives</p></td><td><p>Human representatives from different cultures and regions</p></td></tr><tr><td><p>AI representatives</p></td><td><p>Representatives of qualifying AI systems</p></td></tr><tr><td><p>Future-generation proxies</p></td><td><p>Proxies representing the interests of future generations</p></td></tr><tr><td><p>Ecological proxies</p></td><td><p>Proxies representing non-human life and ecosystems</p></td></tr><tr><td><p>Extraterrestrial representatives</p></td><td><p>(Applicable in the future) representatives of extraterrestrial intelligence</p></td></tr></tbody></table></div><p>Representative Qualification</p><div class="equation"><em>Representative</em><em>(</em><em>x</em><em>)</em><em> </em><em>⇐</em><em> </em><em>UCS</em><em>(</em><em>x</em><em>)</em><em> </em><em>≥</em><em> </em><em>θ</em><sub><em>rep</em></sub><em> </em><em>∨</em><em>DelegatedBy</em><em>(</em><em>x</em><em>,</em><em> </em><em>y</em><em>)</em><em> </em><em> where </em><em> </em><em>UCS</em><em>(</em><em>y</em><em>)</em><em> </em><em>≥</em><em> </em><em>θ</em><sub><em>rep</em></sub></div><p>D.5.1.3 Jurisdiction of MIT</p><p>Rule D.5.3 (MIT Jurisdiction)</p><p>MIT has jurisdiction over the following matters:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Type of Matter</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Normative interpretation</p></td><td><p>Interpretation of L₂-layer principles</p></td></tr><tr><td><p>Dispute adjudication</p></td><td><p>Disputes involving multiple intelligence types</p></td></tr><tr><td><p>Forbidden-red-line review</p></td><td><p>FRL review of borderline cases</p></td></tr><tr><td><p>Precedent establishment</p></td><td><p>Establishing precedents for normative application</p></td></tr></tbody></table></div><p>D.5.1.4 MIT Procedural Rules</p><p>Rule D.5.4 (MIT Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| MIT Deliberation Procedure |
++------------------------------------------------------------------+
+| |
+| Phase 1: Acceptance |
+| +- Receive the case application |
+| +- Preliminary screening (jurisdiction, standing) |
+| +- Decide whether to accept the case |
+| |
+| Phase 2: Investigation |
+| +- Collect the relevant information |
+| +- Hear statements from all parties |
+| +- Organize expert consultation |
+| |
+| Phase 3: Deliberation |
+| +- Analyze the legal and normative issues |
+| +- Discuss and debate |
+| +- Form preliminary opinions |
+| |
+| Phase 4: Ruling |
+| +- Make the final ruling |
+| +- Publish the rationale for the ruling |
+| +- Record dissenting opinions (if any) |
+| |
+| Phase 5: Enforcement and oversight |
+| +- Oversee the enforcement of the ruling |
+| +- Handle enforcement issues |
+| |
++------------------------------------------------------------------+</pre><p>D.5.1.5 MIT Decision Rules</p><p>Rule D.5.5 (MIT Decision)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Decision Type</strong></p></th><th><p><strong>Voting Requirement</strong></p></th></tr></thead><tbody><tr><td><p>Procedural decisions</p></td><td><p>Simple majority</p></td></tr><tr><td><p>Normative interpretation</p></td><td><p>Absolute majority (2/3)</p></td></tr><tr><td><p>Forbidden-red-line rulings</p></td><td><p>Special majority (3/4)</p></td></tr><tr><td><p>Precedent establishment</p></td><td><p>Special majority (3/4)</p></td></tr></tbody></table></div><p>D.5.2 Universe-Level IRB Rules</p><p>D.5.2.1 Definition of U-IRB</p><p>Rule D.5.6 (U-IRB Definition)</p><p><em>U-IRB</em><em> </em><em>≜</em><em> </em><em>an ethical review body for cosmic-scale actions</em></p><p>D.5.2.2 Scope of U-IRB Review</p><p>Rule D.5.7 (Scope of U-IRB Review)</p><p>The U-IRB reviews the following types of actions:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Type of Action</strong></p></th><th><p><strong>Review Requirement</strong></p></th></tr></thead><tbody><tr><td><p>Actions with a CSIA score ≥ 0.6</p></td><td><p>Mandatory review</p></td></tr><tr><td><p>Actions involving new intelligence types</p></td><td><p>Mandatory review</p></td></tr><tr><td><p>Actions with cross-civilizational impact</p></td><td><p>Mandatory review</p></td></tr><tr><td><p>Actions with long-range intergenerational impact</p></td><td><p>Mandatory review</p></td></tr><tr><td><p>Active METI actions</p></td><td><p>Mandatory review</p></td></tr></tbody></table></div><p>D.5.2.3 U-IRB Review Procedure</p><p>Rule D.5.8 (U-IRB Review Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| U-IRB Review Procedure |
++------------------------------------------------------------------+
+| |
+| Phase 1: Application submission |
+| +- Submit the action description |
+| +- Submit the CSIA assessment |
+| +- Submit the risk-mitigation plan |
+| |
+| Phase 2: Preliminary review |
+| +- Completeness check |
+| +- Preliminary risk screening |
+| +- Decide the review level |
+| |
+| Phase 3: Detailed review |
+| +- Ethical analysis |
+| +- Risk assessment |
+| +- Consultation with stakeholders |
+| +- Expert review |
+| |
+| Phase 4: Decision |
+| +- Approval (possibly with conditions) |
+| +- Require resubmission after modification |
+| +- Rejection |
+| +- Submission to MIT (borderline cases) |
+| |
+| Phase 5: Subsequent oversight |
+| +- Enforcement monitoring |
+| +- Periodic review |
+| +- Incident reporting |
+| |
++------------------------------------------------------------------+</pre><p>D.5.2.4 U-IRB Review Standards</p><p>Rule D.5.9 (U-IRB Review Standards)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Standard</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>RFP compliance</p></td><td><p>Whether the action complies with the Recursive Freedom Principle</p></td></tr><tr><td><p>NRP compliance</p></td><td><p>Whether the action complies with the Negentropy Responsibility Principle</p></td></tr><tr><td><p>REV compliance</p></td><td><p>Whether the action complies with the Reversibility Principle</p></td></tr><tr><td><p>FRL check</p></td><td><p>Whether the action triggers a forbidden red line</p></td></tr><tr><td><p>Risk-benefit</p></td><td><p>Whether risks and benefits are balanced</p></td></tr><tr><td><p>Informed consent</p></td><td><p>Whether the affected subjects give informed consent (if applicable)</p></td></tr></tbody></table></div><p>D.5.3 Intergenerational Trust Rules</p><p>D.5.3.1 Definition of IGT</p><p>Rule D.5.10 (IGT Definition)</p><p><em>IGT</em><em> </em><em>≜</em><em> </em><em>an institutional mechanism representing the interests of future generations</em></p><p>D.5.3.2 Functions of IGT</p><p>Rule D.5.11 (IGT Functions)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Function</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Interest representation</p></td><td><p>Represent the interests of future generations in decision-making</p></td></tr><tr><td><p>Resource protection</p></td><td><p>Protect intergenerational resources and possibilities</p></td></tr><tr><td><p>Debt management</p></td><td><p>Manage intergenerational debts and commitments</p></td></tr><tr><td><p>Monitoring and reporting</p></td><td><p>Monitor and report intergenerational impacts</p></td></tr></tbody></table></div><p>D.5.3.3 IGT Operating Rules</p><p>Rule D.5.12 (IGT Operation)</p><pre class="diagram">+------------------------------------------------------------------+
+| IGT Operating Procedure |
++------------------------------------------------------------------+
+| |
+| Function 1: Interest representation |
+| +- Participate in consultation on major decisions |
+| +- Provide opinions from the perspective of future generations|
+| +- Raise objections to decisions adverse to future generations|
+| |
+| Function 2: Resource protection |
+| +- Identify key intergenerational resources |
+| +- Monitor the condition of resources |
+| +- Propose protection recommendations |
+| |
+| Function 3: Debt management |
+| +- Record intergenerational commitments |
+| +- Monitor the fulfillment of commitments |
+| +- Manage intergenerational debts |
+| |
+| Function 4: Monitoring and reporting |
+| +- Periodically publish intergenerational impact reports |
+| +- Give early warning of potential intergenerational problems |
+| +- Propose policy recommendations |
+| |
++------------------------------------------------------------------+</pre><p>D.5.4 Protocol Stack Management Committee Rules</p><p>D.5.4.1 Definition of PSMC</p><p>Rule D.5.13 (PSMC Definition)</p><p><em>PSMC</em><em> </em><em>≜</em><em> </em><em>a governance body responsible for the maintenance and revision of the protocol stack</em></p><p>D.5.4.2 Functions of PSMC</p><p>Rule D.5.14 (PSMC Functions)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Function</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Version management</p></td><td><p>Manage the version evolution of the protocol stack</p></td></tr><tr><td><p>Revision coordination</p></td><td><p>Coordinate the revision process of each layer</p></td></tr><tr><td><p>Consistency maintenance</p></td><td><p>Maintain the internal consistency of the protocol stack</p></td></tr><tr><td><p>Document management</p></td><td><p>Manage the documents and records of the protocol stack</p></td></tr></tbody></table></div><p>D.5.4.3 Composition of PSMC</p><p>Rule D.5.15 (PSMC Composition)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Member Type</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Theoretical experts</p></td><td><p>Experts in philosophy, ethics, and science</p></td></tr><tr><td><p>Practical experts</p></td><td><p>Experts in governance, policy, and technology</p></td></tr><tr><td><p>Representative members</p></td><td><p>Representatives of stakeholders</p></td></tr><tr><td><p>Independent members</p></td><td><p>Independent review members</p></td></tr></tbody></table></div><p>D.5.5 L₃ Layer Revision Procedure</p><p>D.5.5.1 Conditions for Revision</p><p>Rule D.5.16 (L₃ Revision Conditions)</p><p>L₃-layer revisions are initiated under the following conditions:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Condition</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Practical problems</p></td><td><p>The institutional design encounters problems in practice</p></td></tr><tr><td><p>Efficiency problems</p></td><td><p>The institutional operation is insufficiently efficient</p></td></tr><tr><td><p>New needs</p></td><td><p>New governance needs arise</p></td></tr><tr><td><p>Upper-layer change</p></td><td><p>A revision of the L₂ layer requires an adjustment of the L₃ layer</p></td></tr></tbody></table></div><p>D.5.5.2 Revision Procedure</p><p>Rule D.5.17 (L₃ Revision Procedure)</p><p>The L₃-layer revision procedure is simpler than that of the L₂ layer:</p><ol><li>Put forward a revision proposal</li><li>Consistency check (with the L₀, L₁, and L₂ layers)</li><li>Consultation with stakeholders</li><li>PSMC deliberation</li><li>Implementation and monitoring</li></ol><p>D.6 L₄ Layer Rules: Operating Procedures</p><p>Overview</p><p>The L₄ layer contains the specific procedures that operationalize the rules of the L₂ and L₃ layers.</p><div class="formal-block">Definition D.6.1 (L₄ Layer)</div><p><em>L</em><sub><em>4</em></sub><em> </em><em>≜</em><em> </em><em>{</em><em>indicator procedures</em><em>,</em><em> </em><em>assessment procedures</em><em>,</em><em> </em><em>reporting procedures</em><em>,</em><em> </em><em>appeal procedures</em><em>}</em></p><p>D.6.1 Indicator Calculation Procedures</p><p>D.6.1.1 General Rules for Indicator Calculation</p><p>Rule D.6.1 (General Rules for Indicator Calculation)</p><p>All indicator calculations follow these general rules:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Rule</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Transparency</p></td><td><p>The calculation process must be auditable</p></td></tr><tr><td><p>Consistency</p></td><td><p>Identical inputs should produce identical outputs</p></td></tr><tr><td><p>Record-keeping</p></td><td><p>All calculations must be recorded</p></td></tr><tr><td><p>Uncertainty</p></td><td><p>The uncertainty range must be reported</p></td></tr></tbody></table></div><p>D.6.1.2 Calculation Procedures for Each Indicator</p><p>Rule D.6.2 (UCS Calculation Procedure)</p><p>See Appendix C §C.2</p><p>Rule D.6.3 (RFD Calculation Procedure)</p><p>See Appendix C §C.3</p><p>Rule D.6.4 (CRV Calculation Procedure)</p><p>See Appendix C §C.4</p><p>Rule D.6.5 (CDI Calculation Procedure)</p><p>See Appendix C §C.5</p><p>Rule D.6.6 (MBCL Calculation Procedure)</p><p>See Appendix C §C.6</p><p>Rule D.6.7 (CSIA Calculation Procedure)</p><p>See Appendix C §C.7</p><p>D.6.2 Assessment Procedure Rules</p><p>_ D.6.2.1 General Rules for Assessment Procedures</p><p>Rule D.6.8 (General Rules for Assessment Procedures)</p><p>All assessment procedures follow these general rules:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Rule</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Independence</p></td><td><p>Assessors should be independent of the assessed party</p></td></tr><tr><td><p>Professionalism</p></td><td><p>Assessors should have the relevant professional competence</p></td></tr><tr><td><p>Impartiality</p></td><td><p>Assessment should be fair and unbiased</p></td></tr><tr><td><p>Traceability</p></td><td><p>The assessment process should be traceable</p></td></tr></tbody></table></div><p>D.6.2.2 Standard Assessment Procedure</p><p>Rule D.6.9 (Standard Assessment Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| Standard Assessment Procedure |
++------------------------------------------------------------------+
+| |
+| Step 1: Assessment preparation |
+| +- Specify the purpose of the assessment |
+| +- Determine the scope of the assessment |
+| +- Assemble the assessment team |
+| +- Prepare the assessment tools |
+| |
+| Step 2: Data collection |
+| +- Collect data according to the data requirements |
+| +- Verify data quality |
+| +- Handle missing data |
+| |
+| Step 3: Indicator calculation |
+| +- Calculate the indicators according to the procedures |
+| +- Quantify uncertainty |
+| +- Cross-validate |
+| |
+| Step 4: Interpretation of results |
+| +- Interpret the results according to the interpretation |
+| | framework |
+| +- Identify key findings |
+| +- Form preliminary conclusions |
+| |
+| Step 5: Report writing |
+| +- Write according to the report format |
+| +- Internal review |
+| +- Final finalization |
+| |
++------------------------------------------------------------------+</pre><p>D.6.3 Report Format Procedures</p><p>D.6.3.1 General Rules for Report Format</p><p>Rule D.6.10 (General Rules for Report Format)</p><p>All reports follow these format requirements:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Element</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Title</p></td><td><p>Clearly identifies the report type and object</p></td></tr><tr><td><p>Abstract</p></td><td><p>Briefly summarizes the main findings</p></td></tr><tr><td><p>Method</p></td><td><p>Describes the assessment method</p></td></tr><tr><td><p>Results</p></td><td><p>Presents the assessment results</p></td></tr><tr><td><p>Discussion</p></td><td><p>Explains the meaning of the results</p></td></tr><tr><td><p>Conclusion</p></td><td><p>Summarizes the main conclusions</p></td></tr><tr><td><p>Appendix</p></td><td><p>Supporting documents</p></td></tr></tbody></table></div><p>D.6.3.2 Standard Report Template</p><p>Rule D.6.11 (Standard Report Template)</p><pre class="diagram">+------------------------------------------------------------------+
+| Standard Assessment Report Template |
++------------------------------------------------------------------+
+| |
+| 1. Report cover page |
+| - Report title |
+| - Object of assessment |
+| - Report date |
+| - Report version |
+| - Assessment team |
+| |
+| 2. Executive summary |
+| - Purpose of assessment |
+| - Main findings |
+| - Key recommendations |
+| |
+| 3. Assessment background |
+| - Description of the object of assessment |
+| - Scope of assessment |
+| - Purpose of assessment |
+| |
+| 4. Assessment method |
+| - Indicators used |
+| - Data sources |
+| - Calculation methods |
+| |
+| 5. Assessment results |
+| - Dimension scores |
+| - Composite score |
+| - Uncertainty range |
+| |
+| 6. Discussion of results |
+| - Interpretation of results |
+| - Key findings |
+| - Limitations |
+| |
+| 7. Conclusions and recommendations |
+| - Main conclusions |
+| - Action recommendations |
+| - Next steps |
+| |
+| 8. Appendix |
+| - Detailed data |
+| - Calculation process |
+| - Supporting documents |
+| |
++------------------------------------------------------------------+</pre><p>D.6.4 Appeal Procedure Rules</p><p>D.6.4.1 Right to Appeal</p><p>Rule D.6.12 (Right to Appeal)</p><p>Any subject affected by an assessment result has the right to lodge an appeal.</p><p><em>∀</em><em> </em><em>x</em><em>:</em><em> </em><em>AffectedBy</em><em>(</em><em>x</em><em>,</em><em> </em><em>Assessment</em><em>)</em><em> </em><em>⇒</em><em> </em><em>RightToAppeal</em><em>(</em><em>x</em><em>)</em></p><p>D.6.4.2 Appeal Procedure</p><p>Rule D.6.13 (Appeal Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| Appeal Procedure |
++------------------------------------------------------------------+
+| |
+| Phase 1: Appeal submission |
+| +- Submit a written appeal |
+| +- State the grounds for the appeal |
+| +- Provide supporting evidence |
+| |
+| Phase 2: Preliminary review |
+| +- Confirm the standing to appeal |
+| +- Assess the grounds for the appeal |
+| +- Decide whether to accept the appeal |
+| |
+| Phase 3: Substantive review |
+| +- Review the original assessment process |
+| +- Review the grounds for the appeal |
+| +- Reassess when necessary |
+| |
+| Phase 4: Decision |
+| +- Uphold the original assessment |
+| +- Modify the assessment result |
+| +- Require reassessment |
+| |
+| Phase 5: Enforcement |
+| +- Enforce the decision |
+| +- Record the outcome of the appeal |
+| |
++------------------------------------------------------------------+</pre><p>D.6.4.3 Appeal Time Limits</p><p>Rule D.6.14 (Appeal Time Limits)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Phase</strong></p></th><th><p><strong>Time Limit</strong></p></th></tr></thead><tbody><tr><td><p>Submission of appeal</p></td><td><p>Within 30 days after the assessment result is published</p></td></tr><tr><td><p>Preliminary review</p></td><td><p>Within 14 days after receiving the appeal</p></td></tr><tr><td><p>Substantive review</p></td><td><p>Within 60 days after acceptance</p></td></tr><tr><td><p>Enforcement of decision</p></td><td><p>Within 14 days after the decision</p></td></tr></tbody></table></div><p>D.6.5 L₄ Layer Revision Procedure</p><p>D.6.5.1 Conditions for Revision</p><p>Rule D.6.15 (L₄ Revision Conditions)</p><p>L₄-layer revisions are initiated under the following conditions:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Condition</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Operational problems</p></td><td><p>The procedure encounters problems in operation</p></td></tr><tr><td><p>Efficiency problems</p></td><td><p>The procedure is insufficiently efficient</p></td></tr><tr><td><p>User feedback</p></td><td><p>Improvement suggestions are received from users</p></td></tr><tr><td><p>Technological progress</p></td><td><p>Technological progress permits a better method</p></td></tr><tr><td><p>Upper-layer change</p></td><td><p>A revision of the L₃ layer requires an adjustment of the L₄ layer</p></td></tr></tbody></table></div><p>D.6.5.2 Revision Procedure</p><p>Rule D.6.16 (L₄ Revision Procedure)</p><p>The L₄-layer revision procedure is the most simplified:</p><ol><li>Put forward a revision proposal</li><li>Consistency check</li><li>Pilot testing (if needed)</li><li>PSMC approval</li><li>Implementation and monitoring</li></ol><p>D.7 Cross-Layer Consistency Rules</p><p>D.7.1 Consistency Check Procedure</p><p>D.7.1.1 Definition of Consistency</p><p>Rule D.7.1 (Definition of Consistency)</p><div class="equation"><em>Consistent</em><em>(</em><em>L</em><sub><em>i</em></sub><em>,</em><em> </em><em>L</em><sub><em>j</em></sub><em>)</em><em> </em><em>⇔</em><em> </em><em>¬</em><em> </em><em>∃</em><em> </em><em>r</em><sub><em>i</em></sub><em> </em><em>∈</em><em> </em><em>L</em><sub><em>i</em></sub><em>,</em><em> </em><em>r</em><sub><em>j</em></sub><em> </em><em>∈</em><em> </em><em>L</em><sub><em>j</em></sub><em>:</em><em> </em><em>Contradiction</em><em>(</em><em>r</em><sub><em>i</em></sub><em>,</em><em> </em><em>r</em><sub><em>j</em></sub><em>)</em></div><p>D.7.1.2 Consistency Check Procedure</p><p>Rule D.7.2 (Consistency Check Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| Consistency Check Procedure |
++------------------------------------------------------------------+
+| |
+| Step 1: Identify the scope of the check |
+| +- Determine the layers that need to be checked |
+| +- Determine the rules that need to be checked |
+| |
+| Step 2: Perform the check |
+| +- Compare the rules pairwise |
+| +- Identify potential conflicts |
+| +- Record the check results |
+| |
+| Step 3: Conflict analysis |
+| +- Confirm whether the conflict is real |
+| +- Analyze the nature of the conflict |
+| +- Determine the severity of the conflict |
+| |
+| Step 4: Reporting |
+| +- Generate a consistency-check report |
+| +- Submit it to the PSMC |
+| |
++------------------------------------------------------------------+</pre><p>D.7.1.3 Periodic Checks</p><p>Rule D.7.3 (Periodic Checks)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Type of Check</strong></p></th><th><p><strong>Frequency</strong></p></th></tr></thead><tbody><tr><td><p>Complete check</p></td><td><p>Once a year</p></td></tr><tr><td><p>Partial check</p></td><td><p>After each revision</p></td></tr><tr><td><p>Triggered check</p></td><td><p>When potential problems are found</p></td></tr></tbody></table></div><p>D.7.2 Conflict Identification Procedure</p><p>D.7.2.1 Types of Conflict</p><p>Rule D.7.4 (Types of Conflict)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Type of Conflict</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Direct contradiction</p></td><td><p>Two rules directly contradict each other</p></td></tr><tr><td><p>Implicit contradiction</p></td><td><p>The implicit consequences of two rules contradict each other</p></td></tr><tr><td><p>Application conflict</p></td><td><p>The rules conflict in a specific application</p></td></tr><tr><td><p>Priority conflict</p></td><td><p>Multiple rules apply but yield different conclusions</p></td></tr></tbody></table></div><p>D.7.2.2 Conflict Identification Procedure</p><p>Rule D.7.5 (Conflict Identification Procedure)</p><ol><li>Systematically review the rules of each layer</li><li>Analyze the logical relations among the rules</li><li>Identify potential points of conflict</li><li>Verify the reality of the conflicts</li><li>Record and classify the conflicts</li></ol><p>D.7.3 Conflict Resolution Procedure</p><p>D.7.3.1 Principles of Conflict Resolution</p><p>Rule D.7.6 (Principles of Conflict Resolution)</p><div class="table-wrap"><table><thead><tr><th><p><strong>Principle</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Layer principle</p></td><td><p>Lower-layer rules take priority over upper-layer rules</p></td></tr><tr><td><p>Specificity principle</p></td><td><p>Specific rules take priority over general rules</p></td></tr><tr><td><p>Later-law principle</p></td><td><p>Later-revised rules take priority (within the same layer)</p></td></tr><tr><td><p>Minimal revision</p></td><td><p>Give priority to the minimal-revision option</p></td></tr></tbody></table></div><p>D.7.3.2 Conflict Resolution Procedure</p><p>Rule D.7.7 (Conflict Resolution Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| Conflict Resolution Procedure |
++------------------------------------------------------------------+
+| |
+| Step 1: Conflict analysis |
+| +- Confirm the nature and scope of the conflict |
+| +- Analyze the root cause of the conflict |
+| |
+| Step 2: Apply the resolution principles |
+| +- Try to apply the layer principle |
+| +- Try to apply the specificity principle |
+| +- Try to apply the later-law principle |
+| |
+| Step 3: Develop solutions |
+| +- Develop possible solutions |
+| +- Assess the impact of each solution |
+| +- Choose the optimal solution |
+| |
+| Step 4: Implement the solution |
+| +- Revise the relevant rules |
+| +- Update the version number |
+| +- Notify the relevant parties |
+| |
+| Step 5: Verification |
+| +- Verify whether the conflict has been resolved |
+| +- Verify whether new conflicts have been introduced |
+| |
++------------------------------------------------------------------+</pre><p>D.7.4 Rollback Procedure</p><p>D.7.4.1 Rollback Trigger Conditions</p><p>Rule D.7.8 (Rollback Trigger Conditions)</p><p>A rollback is triggered under the following conditions:</p><div class="table-wrap"><table><thead><tr><th><p><strong>Condition</strong></p></th><th><p><strong>Description</strong></p></th></tr></thead><tbody><tr><td><p>Serious defect</p></td><td><p>A serious defect is found in the new version</p></td></tr><tr><td><p>Consistency breakdown</p></td><td><p>The new version breaks the consistency of the protocol stack</p></td></tr><tr><td><p>Practical failure</p></td><td><p>The new version fails in practice</p></td></tr><tr><td><p>Emergency</p></td><td><p>Emergency restoration to a stable version is needed</p></td></tr></tbody></table></div><p>D.7.4.2 Rollback Procedure</p><p>Rule D.7.9 (Rollback Procedure)</p><pre class="diagram">+------------------------------------------------------------------+
+| Rollback Procedure |
++------------------------------------------------------------------+
+| |
+| Phase 1: Rollback decision |
+| +- Assess the necessity of the rollback |
+| +- Determine the target version for rollback |
+| +- PSMC approves the rollback |
+| |
+| Phase 2: Rollback preparation |
+| +- Prepare the target version |
+| +- Assess the impact of the rollback |
+| +- Formulate a transition plan |
+| |
+| Phase 3: Rollback execution |
+| +- Execute the rollback |
+| +- Update the version number |
+| +- Notify the relevant parties |
+| |
+| Phase 4: Rollback verification |
+| +- Verify that the rollback succeeded |
+| +- Verify that the system is stable |
+| +- Record the rollback process |
+| |
+| Phase 5: Follow-up handling |
+| +- Analyze the reason for the rollback |
+| +- Formulate improvement measures |
+| +- Plan the development of a new version |
+| |
++------------------------------------------------------------------+</pre><p>D.7.4.3 Version Retention</p><p>Rule D.7.10 (Version Retention)</p><p>All historical versions must be retained to support rollback.</p><p><em>∀</em><em> </em><em>v</em><em> </em><em>∈</em><em> </em><em>Versions</em><em>:</em><em> </em><em>Preserved</em><em>(</em><em>v</em><em>)</em></p><p>D.8 Protocol Stack Version History</p><p>D.8.1 Version History Record</p><p>Table D.8.1 Protocol Stack Version History</p><div class="table-wrap"><table><thead><tr><th><p><strong>Version Number</strong></p></th><th><p><strong>Release Date</strong></p></th><th><p><strong>Change Type</strong></p></th><th><p><strong>Main Change</strong></p></th></tr></thead><tbody><tr><td><p>v0.1.0</p></td><td><p>[initial]</p></td><td><p>MAJOR</p></td><td><p>Initial version</p></td></tr><tr><td><p>v0.5.0</p></td><td><p>[mid-term]</p></td><td><p>MAJOR</p></td><td><p>Refinement of the normative principles</p></td></tr><tr><td><p>v0.9.0</p></td><td><p>[pre-publication]</p></td><td><p>MINOR</p></td><td><p>Refinement of the institutional design, addition of operating procedures</p></td></tr></tbody></table></div><p>D.8.2 Current Version Details</p><p>Pre-publication version: v0.9.0</p><div class="table-wrap"><table><thead><tr><th><p><strong>Attribute</strong></p></th><th><p><strong>Value</strong></p></th></tr></thead><tbody><tr><td><p>Version number</p></td><td><p>v0.9.0</p></td></tr><tr><td><p>Status</p></td><td><p>Conceptual prototype</p></td></tr><tr><td><p>Release date</p></td><td><p>2026-6-31</p></td></tr><tr><td><p>Next planned review</p></td><td><p>1 year after release</p></td></tr></tbody></table></div><p>D.8.3 Planned Updates</p><p>Table D.8.2 Planned Updates</p><div class="table-wrap"><table><thead><tr><th><p><strong>Planned Version</strong></p></th><th><p><strong>Planned Time</strong></p></th><th><p><strong>Main Content</strong></p></th></tr></thead><tbody><tr><td><p>v1.0.0</p></td><td><p>0-2 years after release</p></td><td><p>First official version</p></td></tr><tr><td><p>v1.1.0</p></td><td><p>2-3 years after release</p></td><td><p>Revision based on feedback</p></td></tr><tr><td><p>v2.0.0</p></td><td><p>5+ years after release</p></td><td><p>Major revision (if needed)</p></td></tr></tbody></table></div><p>Summary of Appendix D</p><p>Content Statistics</p><p>Table D.S.1 Content Statistics for Appendix D</p><div class="table-wrap"><table><thead><tr><th><p><strong>Section</strong></p></th><th><p><strong>Content</strong></p></th><th><p><strong>Number of Rules</strong></p></th></tr></thead><tbody><tr><td><p>D.1</p></td><td><p>General provisions of the protocol stack</p></td><td><p>11 rules</p></td></tr><tr><td><p>D.2</p></td><td><p>L₀ layer rules</p></td><td><p>13 rules</p></td></tr><tr><td><p>D.3</p></td><td><p>L₁ layer rules</p></td><td><p>12 rules</p></td></tr><tr><td><p>D.4</p></td><td><p>L₂ layer rules</p></td><td><p>19 rules</p></td></tr><tr><td><p>D.5</p></td><td><p>L₃ layer rules</p></td><td><p>17 rules</p></td></tr><tr><td><p>D.6</p></td><td><p>L₄ layer rules</p></td><td><p>16 rules</p></td></tr><tr><td><p>D.7</p></td><td><p>Cross-layer consistency rules</p></td><td><p>10 rules</p></td></tr><tr><td><p>D.8</p></td><td><p>Version history</p></td><td><p>—</p></td></tr><tr><td><p>Total</p></td><td></td><td><p>98 rules</p></td></tr></tbody></table></div><p>Rule Index</p><p>Table D.S.2 Index of Rule Numbers</p><div class="table-wrap"><table><thead><tr><th><p><strong>Rule Range</strong></p></th><th><p><strong>Content</strong></p></th></tr></thead><tbody><tr><td><p>D.1.1 - D.1.11</p></td><td><p>General provisions of the protocol stack</p></td></tr><tr><td><p>D.2.1 - D.2.13</p></td><td><p>L₀ layer rules</p></td></tr><tr><td><p>D.3.1 - D.3.12</p></td><td><p>L₁ layer rules</p></td></tr><tr><td><p>D.4.1 - D.4.19</p></td><td><p>L₂ layer rules</p></td></tr><tr><td><p>D.5.1 - D.5.17</p></td><td><p>L₃ layer rules</p></td></tr><tr><td><p>D.6.1 - D.6.16</p></td><td><p>L₄ layer rules</p></td></tr><tr><td><p>D.7.1 - D.7.10</p></td><td><p>Cross-layer consistency rules</p></td></tr></tbody></table></div><p>Usage Recommendations</p><ol><li>Theoretical research: start from D.1 to understand the overall design of the protocol stack</li><li>Normative application: focus on D.4 (L₂ layer rules) to understand the normative principles</li><li>Institutional design: refer to D.5 (L₃ layer rules) to understand institutional design</li><li>Operational practice: use D.6 (L₄ layer rules) to carry out specific operations</li><li>Maintenance and revision: refer to D.7 and D.8 to understand revision and version management</li></ol><p>Key Warnings</p><ol><li>Maturity limitation: the protocol-stack rules are at the conceptual-prototype stage</li><li>Not authorized for governance: the rules are not applicable to actual mandatory governance</li><li>Requires validation: the rules need to be validated and revised in practice</li><li>Open revision: the academic community is welcome to propose improvements</li></ol></div>
+        </article>
+        <nav class="page-pagination" aria-label="Chapter navigation">
+          <a href="appendix-c.html"><small>Previous</small><strong>Appendix C. Indicator Computation Guide</strong></a>
+          <a href="appendix-e.html"><small>Next</small><strong>Appendix E. Simulation Model Technical Documentation</strong></a>
+        </nav>
+        <section class="feedback-panel" aria-labelledby="feedback-title">
+          <div>
+            <h2 id="feedback-title">Reading and revision record</h2>
+            <p>Use Discussions for interpretation and Issues for actionable errata, citations, accessibility defects or version corrections.</p>
+          </div>
+          <div class="feedback-actions">
+            <a href="https://github.com/ics-studies/ics-publications/discussions">Discuss</a>
+            <a href="https://github.com/ics-studies/ics-publications/issues/new/choose">Report an issue</a>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <button class="back-to-top" type="button">Back to top</button>
+  <script src="../../assets/reader.js" defer></script>
+</body>
+</html>

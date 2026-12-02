@@ -1,30 +1,53 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="../favicon.svg">
-<title>ICS Publications Reader</title><meta name="description" content="Online reading and public review for ICS publications.">
-<style>
-:root{--bg:#07101d;--panel:#0d1b2b;--line:#223b52;--ink:#e8eef4;--muted:#a9b8c6;--accent:#76d6e8;--gold:#d9ad66}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 10%,#12304a 0,transparent 34%),var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif}
-a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
-.brand{font:700 14px/1.4 Orbitron,system-ui;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
-.nav-links{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex-wrap:wrap}.nav-links a{text-decoration:none;color:var(--muted);font-size:.92rem}.nav-links a:hover{color:var(--ink)}
-.hero{padding:96px 0 60px;border-bottom:1px solid var(--line)}
-.eyebrow{font:600 12px/1.4 Orbitron,system-ui;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-h1{font:700 clamp(2.4rem,7vw,5rem)/1.05 Orbitron,system-ui;margin:18px 0}h2{font:600 1.65rem/1.3 Orbitron,system-ui;margin:0 0 18px}
-.tagline{font-size:clamp(1.1rem,2vw,1.35rem);color:var(--muted);max-width:720px}.badge{display:inline-block;padding:7px 11px;border:1px solid var(--gold);color:var(--gold);border-radius:999px;margin-top:22px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.button{display:inline-block;padding:12px 18px;border:1px solid var(--accent);border-radius:8px;text-decoration:none;color:var(--accent);font-weight:700}
-.shot{margin-top:42px;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 20px 70px #0008}.shot img{display:block;width:100%;height:auto}
-main{padding:58px 0 90px}.grid{display:grid;grid-template-columns:2fr 1fr;gap:38px}.card{display:block;padding:24px;border:1px solid var(--line);border-radius:12px;background:#0a1726;text-decoration:none;transition:border-color .2s ease}.card:hover{border-color:var(--accent)}
-.card p:first-child{margin-top:0}.meta{display:grid;gap:12px;margin:0}.meta div{padding-bottom:12px;border-bottom:1px solid var(--line)}.meta dt{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}.meta dd{margin:4px 0 0;font-weight:600}
-.notice{border-left:3px solid var(--gold);padding:12px 16px;background:#16160f;color:#e7d7b8;margin:24px 0}.footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding-top:64px}.nav{align-items:flex-start;flex-direction:column;gap:10px}.nav-links{justify-content:flex-start;gap:10px}.nav-links a{font-size:.86rem}}
-</style></head>
-<body><div class="wrap"><nav class="nav"><a class="brand" href="./">ICS Reader</a><div class="nav-links"><a href="https://github.com/ics-studies/ics-publications/discussions">Discussions</a><a href="https://github.com/ics-studies/ics-publications/issues">Issues</a><a href="https://ics-studies.org">Canonical site</a></div></nav></div>
-<header class="hero"><div class="wrap"><div class="eyebrow">Interstellar Civilization Studies</div>
-<h1>Publications Reader</h1><p class="tagline">Online reading, version records and public scholarly review.</p>
-<span class="badge">Reader initialized · English editions pending</span></div></header>
-<main class="wrap"><h2>Works</h2><div class="grid">
-<a class="card" href="normative-foundations-en/" aria-labelledby="work-normative-title"><h2 id="work-normative-title">Normative Foundations of Interstellar Civilizations</h2><p>English four-volume edition. Awaiting the author-supplied final source.</p><p><strong>Status:</strong> source not yet deposited.</p></a>
-<a class="card" href="recursive-freedom-en/" aria-labelledby="work-recursive-title"><h2 id="work-recursive-title">On Recursive Freedom</h2><p>English edition. Awaiting the author-supplied final source.</p><p><strong>Status:</strong> source not yet deposited.</p></a>
-<a class="card" href="starship-mars-orbital-compute/" aria-labelledby="work-starship-title"><h2 id="work-starship-title">Starship, the Moon, Mars, and Orbital Compute</h2><p>Online reading position reserved. The seventh draft remains strictly confidential until the 2027 release review.</p><p><strong>Status:</strong> reserved, not public.</p></a>
-</div></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ICS Publications Reader</title>
+  <meta name="description" content="Online reading, version records and public scholarly review for Interstellar Civilization Studies books.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ICS Publications Reader">
+  <meta property="og:description" content="Online reading, version records and public scholarly review for Interstellar Civilization Studies books.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="assets/reader.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "ICS Publications Reader", "url": "https://ics-studies.github.io/ics-publications/reader/", "isPartOf": {"@type": "Organization", "name": "Interstellar Civilization Studies"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the books</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./"><span class="brand-mark">ICS</span>Publications Reader</a>
+      <div class="topbar-tools">
+        <a class="tool-link" href="https://ics-studies.org">ICS website</a>
+        <a class="tool-link" href="https://github.com/ics-studies/ics-publications/discussions">Discussions</a>
+        <a class="tool-link" href="https://github.com/ics-studies/ics-publications/issues/new/choose">Issues</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap catalogue-hero">
+      <h1>Publications Reader</h1>
+      <p class="lead">Online reading, version records and public scholarly review for works in Interstellar Civilization Studies. The canonical publication record remains the ICS website.</p>
+      <div class="catalogue-actions">
+        <a class="button primary" href="normative-foundations-en/">Begin reading</a>
+        <a class="button secondary" href="https://github.com/ics-studies/ics-publications/discussions">Join the reading discussion</a>
+      </div>
+    </section>
+    <section class="catalogue-section">
+      <div class="wrap">
+        <ul class="volume-list"><li><a class="volume-row" href="normative-foundations-en/"><span class="volume-number">4</span><div><h2>The Normative Foundations of Interstellar Civilization</h2><p>4 volumes · 54 reading sections · approximately 2278 min</p></div><span class="volume-arrow">Open book</span></a></li><li><a class="volume-row" href="recursive-freedom-en/"><span class="volume-number">2</span><div><h2>On Recursive Freedom: A Theory of the Freedom to Revise</h2><p>2 volumes · 47 reading sections · approximately 1761 min</p></div><span class="volume-arrow">Open book</span></a></li></ul>
+      </div>
+    </section>
+    <section class="catalogue-section">
+      <div class="wrap">
+        <h2>Read online. Revise in public.</h2>
+        <p>Every available volume is divided into chapter-level pages. Use Discussions for interpretation and Ideas; use Issues for errata, citation corrections, accessibility defects and version problems. The unpublished second edition and confidential source files are excluded.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="catalogue-footer"><div class="wrap">Interstellar Civilization Studies · Online reading layer · Text rights reserved unless a work page states otherwise.</div></footer>
+  <button class="back-to-top" type="button">Back to top</button>
+  <script src="assets/reader.js" defer></script>
+</body>
+</html>

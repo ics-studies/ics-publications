@@ -1,0 +1,32 @@
+name: Version record
+description: Report a version label, changelog, canonical URL or edition-record problem.
+title: "[Version] "
+labels: ["version"]
+body:
+  - type: dropdown
+    id: work
+    attributes:
+      label: Work
+      options:
+        - The Normative Foundations of Interstellar Civilization
+        - On Recursive Freedom: A Theory of the Freedom to Revise
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Current version or URL
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is inconsistent or outdated
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed version record or correction
+    validations:
+      required: true

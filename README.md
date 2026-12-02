@@ -2,34 +2,48 @@
 
 The public, versioned reading and review layer for Interstellar Civilization Studies.
 
-## Status
+## Available works
 
-This repository is being initialized before the final English editions are supplied by the
-author. It contains the reader, catalog, discussion structure and issue workflow. It does not
-yet contain the two English book manuscripts or the unpublished second edition.
-
-## Works
-
-| Work | Reader | Status |
+| Work | Online reading | Status |
 |---|---|---|
-| Normative Foundations of Interstellar Civilizations, English four-volume edition | `/reader/normative-foundations-en/` | Awaiting author-supplied English source |
-| On Recursive Freedom, English edition | `/reader/recursive-freedom-en/` | Awaiting author-supplied English source |
-| Starship, the Moon, Mars, and Orbital Compute | `/reader/starship-mars-orbital-compute/` | Reserved; strict confidentiality until 2027 release review |
+| **The Normative Foundations of Interstellar Civilization**, four volumes | [Volume I](https://ics-studies.github.io/ics-publications/reader/normative-foundations-en/volume-i/) · [II](https://ics-studies.github.io/ics-publications/reader/normative-foundations-en/volume-ii/) · [III](https://ics-studies.github.io/ics-publications/reader/normative-foundations-en/volume-iii/) · [IV](https://ics-studies.github.io/ics-publications/reader/normative-foundations-en/volume-iv/) | English online edition |
+| **On Recursive Freedom: A Theory of the Freedom to Revise**, two volumes | [Volume I](https://ics-studies.github.io/ics-publications/reader/recursive-freedom-en/volume-i/) · [II](https://ics-studies.github.io/ics-publications/reader/recursive-freedom-en/volume-ii/) | English online edition, v1.0.0 |
+
+Reader home: <https://ics-studies.github.io/ics-publications/reader/>
 
 ## Reading policy
 
-- The ICS website is the canonical reading surface.
-- This repository is the versioned mirror.
-- The reader exposes online reading only; no PDF, EPUB or download button is offered.
-- The unpublished six-volume second-edition source and protected calibration material are excluded.
-- Public HTML remains technically copyable by its nature; no claim of technical impossibility is made.
+- The ICS website is the canonical publication surface.
+- This repository is the versioned GitHub reading mirror.
+- Every book is divided into chapter-level pages with a volume table of contents,
+  reading progress, adjustable type size and a mobile contents drawer.
+- The reader distributes HTML for online reading only. No Word, PDF, EPUB or
+  download control is included.
+- The unpublished six-volume second edition, confidential source manuscripts and
+  protected calibration data are excluded.
+- Mathematical formulas use KaTeX when the CDN is available and preserve their
+  source notation when it is not.
+- Public HTML can still be copied by its technical nature. The repository makes
+  no claim that browser-delivered text can be made technically impossible to copy.
 
-## Discussion and issue areas
+## Discussion and issues
 
-- **Discussions:** Announcements, General, Ideas, Polls, Q&A and Show and tell.
-- **Volume routing:** apply one `volume-i` to `volume-vi` label to each discussion
-  or issue so cross-volume work remains searchable.
-- **Issues:** source errors, citation corrections, rendering defects, accessibility defects and proposal updates.
-- **Not accepted:** personal data, confidential calibration samples, copyright-infringing text, harassment and off-topic promotion.
+- [Discussions](https://github.com/ics-studies/ics-publications/discussions) are
+  for interpretation, reading groups, research questions, proposals and release
+  announcements.
+- [Issues](https://github.com/ics-studies/ics-publications/issues/new/choose)
+  are for actionable errata, conceptual objections, reader defects, version
+  records, rights concerns and accessibility problems.
+- Book and volume routing uses work and volume labels. Confidential material,
+  personal data, illegally copied text, harassment and undisclosed promotion are
+  not accepted.
 
-See `docs/MODERATION.md` and `docs/ISSUE_TAXONOMY.md`.
+See [`docs/READING_POLICY.md`](docs/READING_POLICY.md),
+[`docs/MODERATION.md`](docs/MODERATION.md) and
+[`docs/ISSUE_TAXONOMY.md`](docs/ISSUE_TAXONOMY.md).
+
+## Rights
+
+Text rights are reserved unless a work page states otherwise. The site code and
+book text are distinct: access to the reader does not grant a republication
+licence.

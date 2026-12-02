@@ -1,18 +1,37 @@
 {
   "updated": "2026-12-02",
   "canonical": "https://ics-studies.org",
+  "downloads": false,
   "works": [
     {
       "id": "normative-foundations-en",
-      "title": "Normative Foundations of Interstellar Civilizations",
-      "status": "awaiting-author-source",
-      "downloads": false
+      "title": "The Normative Foundations of Interstellar Civilization",
+      "author": "Xue Zhixin",
+      "edition": "Preliminary English Edition · Four Volumes · 2026",
+      "version": "v1.0.0.0",
+      "doi": "https://doi.org/10.5281/zenodo.21979098",
+      "canonical": "https://ics-studies.org/en/first-edition.html",
+      "status": "available-online",
+      "downloads": false,
+      "volumes": 4,
+      "reading_sections": 54,
+      "estimated_reading_minutes": 2278,
+      "reader": "https://ics-studies.github.io/ics-publications/reader/normative-foundations-en/"
     },
     {
       "id": "recursive-freedom-en",
       "title": "On Recursive Freedom: A Theory of the Freedom to Revise",
-      "status": "awaiting-author-source",
-      "downloads": false
+      "author": "Xue Zhixin",
+      "edition": "Preliminary English Edition · Two Volumes · v1.0.0 · 2026",
+      "version": "v1.0.0",
+      "doi": "https://doi.org/10.5281/zenodo.24217876",
+      "canonical": "https://ics-studies.org/en/book-overview.html#recursive-freedom",
+      "status": "available-online",
+      "downloads": false,
+      "volumes": 2,
+      "reading_sections": 47,
+      "estimated_reading_minutes": 1761,
+      "reader": "https://ics-studies.github.io/ics-publications/reader/recursive-freedom-en/"
     },
     {
       "id": "starship-mars-orbital-compute",

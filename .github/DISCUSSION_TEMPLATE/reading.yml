@@ -1,6 +1,16 @@
 title: "[Reading] "
 labels: ["discussion"]
 body:
+  - type: dropdown
+    id: work
+    attributes:
+      label: Work
+      options:
+        - The Normative Foundations of Interstellar Civilization
+        - On Recursive Freedom: A Theory of the Freedom to Revise
+        - Cross-work discussion
+    validations:
+      required: true
   - type: input
     id: chapter
     attributes:

@@ -1,0 +1,33 @@
+name: Private rights or confidentiality concern
+description: Start a restricted report for attribution, quotation, licence, takedown or confidentiality.
+title: "[Rights] "
+labels: ["rights"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post personal data, confidential manuscripts, credentials, calibration samples or other sensitive material in this public issue.
+        For a private report, email members@ics-studies.org instead.
+  - type: dropdown
+    id: work
+    attributes:
+      label: Work
+      options:
+        - The Normative Foundations of Interstellar Civilization
+        - On Recursive Freedom: A Theory of the Freedom to Revise
+        - Reader software or site
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: Non-sensitive description of the concern
+    validations:
+      required: true
+  - type: input
+    id: private_contact
+    attributes:
+      label: Private contact route
+      description: State that you have emailed members@ics-studies.org. Do not paste confidential material here.
+    validations:
+      required: true
