@@ -1,0 +1,23 @@
+name: Conceptual objection
+description: Submit a bounded objection to a definition, argument or inference.
+title: "[Conceptual] "
+labels: ["conceptual"]
+body:
+  - type: input
+    id: locator
+    attributes:
+      label: Precise passage or section
+    validations:
+      required: true
+  - type: textarea
+    id: objection
+    attributes:
+      label: The objection in its strongest form
+    validations:
+      required: true
+  - type: textarea
+    id: consequence
+    attributes:
+      label: What changes if the objection is accepted
+    validations:
+      required: true

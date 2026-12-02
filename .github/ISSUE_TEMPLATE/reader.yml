@@ -1,0 +1,23 @@
+name: Reader defect
+description: Report navigation, rendering or accessibility problems.
+title: "[Reader] "
+labels: ["reader"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Reader URL
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, operating system and display size
+    validations:
+      required: true

@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-02",
+  "canonical": "https://ics-studies.org",
+  "works": [
+    {
+      "id": "normative-foundations-en",
+      "title": "Normative Foundations of Interstellar Civilizations",
+      "status": "awaiting-author-source",
+      "downloads": false
+    },
+    {
+      "id": "recursive-freedom-en",
+      "title": "On Recursive Freedom: A Theory of the Freedom to Revise",
+      "status": "awaiting-author-source",
+      "downloads": false
+    },
+    {
+      "id": "starship-mars-orbital-compute",
+      "title": "Starship, the Moon, Mars, and Orbital Compute",
+      "status": "confidential-placeholder",
+      "downloads": false
+    }
+  ]
+}

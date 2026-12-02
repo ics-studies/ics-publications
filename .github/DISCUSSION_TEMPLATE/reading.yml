@@ -1,0 +1,19 @@
+title: "[Reading] "
+labels: ["discussion"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Work and chapter
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or interpretation
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant passages and context

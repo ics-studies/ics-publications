@@ -1,0 +1,29 @@
+name: Errata
+description: Report a factual, citation, typographical or translation correction.
+title: "[Errata] "
+labels: ["errata"]
+body:
+  - type: input
+    id: work
+    attributes:
+      label: Work and version
+    validations:
+      required: true
+  - type: input
+    id: locator
+    attributes:
+      label: Chapter, section or URL
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Current text and proposed correction
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source or reasoning
+    validations:
+      required: true
